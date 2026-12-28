@@ -1,0 +1,357 @@
+{
+ "demo": true,
+ "categories": [
+  {
+   "key": "demo-cafe",
+   "name": "가상 카페",
+   "models": [
+    {
+     "id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna"
+    },
+    {
+     "id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite"
+    },
+    {
+     "id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews"
+    },
+    {
+     "id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab"
+    }
+   ],
+   "brands": [
+    {
+     "name": "달빛커피",
+     "rank": 1,
+     "rates": {
+      "openai/gpt-6-luna": 0.52,
+      "serpapi/naver-ai-overview": 0.42,
+      "anthropic/claude-haiku-5.5": 0.7,
+      "google/gemini-3.5-flash-lite": 0.38,
+      "serpapi/google-ai-overview": 0.64,
+      "serpapi/naver-ai-mode": 0.54
+     }
+    },
+    {
+     "name": "구름로스터스",
+     "rank": 2,
+     "rates": {
+      "openai/gpt-6-luna": 0.33,
+      "serpapi/naver-ai-overview": 0.58,
+      "anthropic/claude-haiku-5.5": 0.32,
+      "google/gemini-3.5-flash-lite": 0.54,
+      "serpapi/google-ai-overview": 0.34,
+      "serpapi/naver-ai-mode": 0.35
+     }
+    },
+    {
+     "name": "콩한알",
+     "rank": 3,
+     "rates": {
+      "openai/gpt-6-luna": 0.5,
+      "serpapi/naver-ai-overview": 0.72,
+      "anthropic/claude-haiku-5.5": 0.33,
+      "google/gemini-3.5-flash-lite": 0.39,
+      "serpapi/google-ai-overview": 0.61,
+      "serpapi/naver-ai-mode": 0.79
+     }
+    },
+    {
+     "name": "느린오후",
+     "rank": 4,
+     "rates": {
+      "openai/gpt-6-luna": 0.54,
+      "serpapi/naver-ai-overview": 0.44,
+      "anthropic/claude-haiku-5.5": 0.77,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.7,
+      "serpapi/naver-ai-mode": 0.38
+     }
+    },
+    {
+     "name": "파란머그",
+     "rank": 5,
+     "rates": {
+      "openai/gpt-6-luna": 0.26,
+      "serpapi/naver-ai-overview": 0.25,
+      "anthropic/claude-haiku-5.5": 0.35,
+      "google/gemini-3.5-flash-lite": 0.64,
+      "serpapi/google-ai-overview": 0.28,
+      "serpapi/naver-ai-mode": 0.51
+     }
+    },
+    {
+     "name": "열두시카페",
+     "rank": 6,
+     "rates": {
+      "openai/gpt-6-luna": 0.5,
+      "serpapi/naver-ai-overview": 0.35,
+      "anthropic/claude-haiku-5.5": 0.45,
+      "google/gemini-3.5-flash-lite": 0.18,
+      "serpapi/google-ai-overview": 0.17,
+      "serpapi/naver-ai-mode": 0.26
+     }
+    },
+    {
+     "name": "모카정류장",
+     "rank": 7,
+     "rates": {
+      "openai/gpt-6-luna": 0.48,
+      "serpapi/naver-ai-overview": 0.34,
+      "anthropic/claude-haiku-5.5": 0.28,
+      "google/gemini-3.5-flash-lite": 0.43,
+      "serpapi/google-ai-overview": 0.35,
+      "serpapi/naver-ai-mode": 0.27
+     }
+    },
+    {
+     "name": "솔방울커피",
+     "rank": 8,
+     "rates": {
+      "openai/gpt-6-luna": 0.5,
+      "serpapi/naver-ai-overview": 0.45,
+      "anthropic/claude-haiku-5.5": 0.2,
+      "google/gemini-3.5-flash-lite": 0.38,
+      "serpapi/google-ai-overview": 0.35,
+      "serpapi/naver-ai-mode": 0.55
+     }
+    },
+    {
+     "name": "하루한잔",
+     "rank": 9,
+     "rates": {
+      "openai/gpt-6-luna": 0.43,
+      "serpapi/naver-ai-overview": 0.18,
+      "anthropic/claude-haiku-5.5": 0.57,
+      "google/gemini-3.5-flash-lite": 0.09,
+      "serpapi/google-ai-overview": 0.25,
+      "serpapi/naver-ai-mode": 0.44
+     }
+    },
+    {
+     "name": "언덕위원두",
+     "rank": 10,
+     "rates": {
+      "openai/gpt-6-luna": 0.07,
+      "serpapi/naver-ai-overview": 0.25,
+      "anthropic/claude-haiku-5.5": 0.0,
+      "google/gemini-3.5-flash-lite": 0.35,
+      "serpapi/google-ai-overview": 0.41,
+      "serpapi/naver-ai-mode": 0.3
+     }
+    },
+    {
+     "name": "새벽라떼",
+     "rank": 11,
+     "rates": {
+      "openai/gpt-6-luna": 0.43,
+      "serpapi/naver-ai-overview": 0.12,
+      "anthropic/claude-haiku-5.5": 0.33,
+      "google/gemini-3.5-flash-lite": 0.27,
+      "serpapi/google-ai-overview": 0.26,
+      "serpapi/naver-ai-mode": 0.2
+     }
+    },
+    {
+     "name": "종이컵상회",
+     "rank": 12,
+     "rates": {
+      "openai/gpt-6-luna": 0.37,
+      "serpapi/naver-ai-overview": 0.43,
+      "anthropic/claude-haiku-5.5": 0.17,
+      "google/gemini-3.5-flash-lite": 0.27,
+      "serpapi/google-ai-overview": 0,
+      "serpapi/naver-ai-mode": 0.29
+     }
+    }
+   ]
+  },
+  {
+   "key": "demo-toy",
+   "name": "가상 장난감",
+   "models": [
+    {
+     "id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna"
+    },
+    {
+     "id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite"
+    },
+    {
+     "id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews"
+    },
+    {
+     "id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab"
+    }
+   ],
+   "brands": [
+    {
+     "name": "뚝딱블록",
+     "rank": 1,
+     "rates": {
+      "openai/gpt-6-luna": 0.7,
+      "serpapi/naver-ai-overview": 0.9,
+      "anthropic/claude-haiku-5.5": 0.8,
+      "google/gemini-3.5-flash-lite": 0.5,
+      "serpapi/google-ai-overview": 0.56,
+      "serpapi/naver-ai-mode": 0.71
+     }
+    },
+    {
+     "name": "꼬마공방",
+     "rank": 2,
+     "rates": {
+      "openai/gpt-6-luna": 0.31,
+      "serpapi/naver-ai-overview": 0.56,
+      "anthropic/claude-haiku-5.5": 0.39,
+      "google/gemini-3.5-flash-lite": 0.37,
+      "serpapi/google-ai-overview": 0.33,
+      "serpapi/naver-ai-mode": 0.73
+     }
+    },
+    {
+     "name": "별똥별토이",
+     "rank": 3,
+     "rates": {
+      "openai/gpt-6-luna": 0.33,
+      "serpapi/naver-ai-overview": 0.4,
+      "anthropic/claude-haiku-5.5": 0.48,
+      "google/gemini-3.5-flash-lite": 0.75,
+      "serpapi/google-ai-overview": 0.31,
+      "serpapi/naver-ai-mode": 0.51
+     }
+    },
+    {
+     "name": "나무기차",
+     "rank": 4,
+     "rates": {
+      "openai/gpt-6-luna": 0.53,
+      "serpapi/naver-ai-overview": 0.71,
+      "anthropic/claude-haiku-5.5": 0.68,
+      "google/gemini-3.5-flash-lite": 0.7,
+      "serpapi/google-ai-overview": 0.38,
+      "serpapi/naver-ai-mode": 0.45
+     }
+    },
+    {
+     "name": "반짝퍼즐",
+     "rank": 5,
+     "rates": {
+      "openai/gpt-6-luna": 0.38,
+      "serpapi/naver-ai-overview": 0.68,
+      "anthropic/claude-haiku-5.5": 0.72,
+      "google/gemini-3.5-flash-lite": 0.26,
+      "serpapi/google-ai-overview": 0.28,
+      "serpapi/naver-ai-mode": 0.31
+     }
+    },
+    {
+     "name": "둥둥인형",
+     "rank": 6,
+     "rates": {
+      "openai/gpt-6-luna": 0.27,
+      "serpapi/naver-ai-overview": 0.41,
+      "anthropic/claude-haiku-5.5": 0.47,
+      "google/gemini-3.5-flash-lite": 0.29,
+      "serpapi/google-ai-overview": 0.14,
+      "serpapi/naver-ai-mode": 0.37
+     }
+    },
+    {
+     "name": "상상상자",
+     "rank": 7,
+     "rates": {
+      "openai/gpt-6-luna": 0.31,
+      "serpapi/naver-ai-overview": 0.42,
+      "anthropic/claude-haiku-5.5": 0.63,
+      "google/gemini-3.5-flash-lite": 0.49,
+      "serpapi/google-ai-overview": 0.39,
+      "serpapi/naver-ai-mode": 0.45
+     }
+    },
+    {
+     "name": "콩콩로봇",
+     "rank": 8,
+     "rates": {
+      "openai/gpt-6-luna": 0.44,
+      "serpapi/naver-ai-overview": 0.09,
+      "anthropic/claude-haiku-5.5": 0.56,
+      "google/gemini-3.5-flash-lite": 0.5,
+      "serpapi/google-ai-overview": 0.55,
+      "serpapi/naver-ai-mode": 0.51
+     }
+    },
+    {
+     "name": "무지개조각",
+     "rank": 9,
+     "rates": {
+      "openai/gpt-6-luna": 0.24,
+      "serpapi/naver-ai-overview": 0.24,
+      "anthropic/claude-haiku-5.5": 0.08,
+      "google/gemini-3.5-flash-lite": 0.38,
+      "serpapi/google-ai-overview": 0.05,
+      "serpapi/naver-ai-mode": 0.06
+     }
+    },
+    {
+     "name": "아기곰상점",
+     "rank": 10,
+     "rates": {
+      "openai/gpt-6-luna": 0.1,
+      "serpapi/naver-ai-overview": 0.07,
+      "anthropic/claude-haiku-5.5": 0.17,
+      "google/gemini-3.5-flash-lite": 0.01,
+      "serpapi/google-ai-overview": 0,
+      "serpapi/naver-ai-mode": 0.06
+     }
+    },
+    {
+     "name": "딸깍큐브",
+     "rank": 11,
+     "rates": {
+      "openai/gpt-6-luna": 0,
+      "serpapi/naver-ai-overview": 0.14,
+      "anthropic/claude-haiku-5.5": 0,
+      "google/gemini-3.5-flash-lite": 0.43,
+      "serpapi/google-ai-overview": 0.28,
+      "serpapi/naver-ai-mode": 0.02
+     }
+    },
+    {
+     "name": "바람개비랩",
+     "rank": 12,
+     "rates": {
+      "openai/gpt-6-luna": 0.04,
+      "serpapi/naver-ai-overview": 0.09,
+      "anthropic/claude-haiku-5.5": 0.1,
+      "google/gemini-3.5-flash-lite": 0,
+      "serpapi/google-ai-overview": 0.38,
+      "serpapi/naver-ai-mode": 0.46
+     }
+    }
+   ]
+  }
+ ]
+}

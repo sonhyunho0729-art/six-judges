@@ -1,0 +1,88 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>여섯 심판 테스트</title>
+<pre id="out">RUNNING</pre>
+<iframe id="app" width="390" height="900"></iframe>
+<script src="../site/game.js"></script>
+<script>
+// 프로젝트 폴더에서 python -m http.server 실행 후 /tests/test.html 열기
+const G = SixJudges, lines = [];
+const ok = (c, m) => lines.push((c ? 'PASS ' : 'FAIL ') + m);
+const wait = ms => new Promise(r => setTimeout(r, ms));
+(async () => {
+  const part = new URLSearchParams(location.search).get('part'); // rules, sim, ui. 없으면 전부
+  const real = await fetch('../site/data/genrank.json'); // 있으면 실제 데이터로 검사
+  const data = await (real.ok ? real : await fetch('../site/data/demo.json')).json();
+  lines.push('INFO 데이터: ' + (data.demo ? '가상' : '실제') + ', 분야 ' + data.categories.length);
+  const cat = data.categories[0];
+  if (!part || part === 'rules') {
+  ok(G.CELLS.length === 10 && G.SEAMS.length === 19, '보드 10칸, 이음새 19곳');
+  ok(JSON.stringify(G.create(cat, 's')) === JSON.stringify(G.create(cat, 's')), '같은 시드는 같은 판');
+  const s0 = G.create(cat, 's');
+  ok(new Set(s0.hands.flat().map(c => c.name)).size === 10, '카드 10장 중복 없음');
+
+  const card = (n, r) => ({ name: n, rates: { a: r, b: 1 - r } });
+  const t = { board: G.CELLS.map(() => null), hands: [[card('x', .5)], [card('y', .4)]], judges: G.SEAMS.map(() => 'a'), turn: 0, log: [] };
+  const lose = G.play(G.play(t, 0, 0), 0, 1);
+  ok(G.score(lose).join() === '3,0' && lose.log[0].player === 0, '지는 자리에 놓으면 빼앗김');
+  const win = G.play(G.play({ ...t, judges: G.SEAMS.map(() => 'b') }, 0, 0), 0, 1);
+  ok(G.score(win).join() === '1,2', '심판이 바뀌면 결과도 바뀜');
+  const tie = G.play(G.play({ ...t, hands: [[card('x', .5)], [card('y', .5)]] }, 0, 0), 0, 1);
+  ok(G.score(tie).join() === '2,1', '같으면 그대로');
+  let threw = false; try { G.play(G.play(t, 0, 0), 0, 0); } catch (e) { threw = true; }
+  ok(threw, '찬 칸에는 못 놓음');
+
+  }
+  if (!part || part === 'sim') {
+  const run = (a, b, n) => {
+    const w = [0, 0, 0]; let slow = 0;
+    for (let i = 0; i < n; i++) {
+      const r = G.rng('sim' + i); let s = G.create(data.categories[i % data.categories.length], 'g' + i);
+      while (!G.isOver(s)) {
+        const at = performance.now(), m = G.choose(s, s.turn ? b : a, r);
+        slow = Math.max(slow, performance.now() - at); s = G.play(s, m[0], m[1]);
+      }
+      const [x, y] = G.score(s); w[x > y ? 0 : x < y ? 1 : 2]++;
+    }
+    return { w, slow: Math.round(slow) };
+  };
+  const hh = run('hard', 'hard', 200), eh = run('easy', 'hard', 60), he = run('hard', 'easy', 60);
+  lines.push('INFO 선공승/후공승/무: 어려움끼리 ' + hh.w + ' | 쉬움 대 어려움 ' + eh.w + ' | 어려움 대 쉬움 ' + he.w + ' | 최장 수읽기 ' + Math.max(hh.slow, eh.slow, he.slow) + 'ms');
+  ok(hh.w[0] >= 70 && hh.w[0] <= 130 && hh.w[2] === 0, '선공과 후공이 비슷함(200판 중 선공 70~130승), 무승부 없음');
+  ok(eh.w[1] > eh.w[0] && he.w[0] > he.w[1], '어려움이 쉬움보다 강함');
+
+  }
+  if (part === 'mid' || part === 'end') { // 화면 캡처용
+    const f = document.getElementById('app'); document.getElementById('out').hidden = true;
+    localStorage.clear(); document.body.style.margin = 0; f.style.cssText = 'border:0;width:100vw;height:100vh';
+    f.src = '../site/index.html'; await new Promise(r => f.onload = r); await wait(500);
+    for (let i = 0; i < (part === 'mid' ? 1 : 5); i++) {
+      f.contentDocument.querySelector('#hand0 button').click();
+      f.contentDocument.querySelector('.cell.open').dispatchEvent(new f.contentWindow.MouseEvent('click', { bubbles: true }));
+      await wait(1700);
+    }
+    if (part === 'mid') f.contentDocument.querySelector('#hand0 button').click();
+  }
+  if (!part || part === 'ui') {
+  // 실제 화면을 눌러 한 판을 끝까지 둔다
+  const f = document.getElementById('app');
+  localStorage.clear();
+  f.src = '../site/index.html'; await new Promise(r => f.onload = r); await wait(500);
+  const d = f.contentDocument, $ = q => d.querySelector(q);
+  const tip = () => $('#coach').hidden ? '-' : $('#coachText').textContent[0], tips = [tip()];
+  for (let i = 0; i < 5; i++) {
+    $('#hand0 button').click(); tips.push(tip());
+    $('.cell.open').dispatchEvent(new f.contentWindow.MouseEvent('click', { bubbles: true }));
+    await wait(1100); tips.push(tip());
+  }
+  ok(tips.join('').startsWith('1234-') && !/\d/.test(tips.slice(4).join('')), '첫 판 안내가 1~4단계로 나오고 사라짐');
+  ok(!$('#result').hidden && +$('#s0').textContent + +$('#s1').textContent === 11, '화면에서 한 판 완주');
+  ok($('#facts').children.length >= 1, '결과 해설 표시');
+  ok(d.documentElement.scrollWidth <= 390, '휴대폰 폭에서 가로 넘침 없음');
+  $('#again').click();
+  ok($('#result').hidden && $('#s0').textContent === '1', '한 판 더');
+  }
+})().catch(e => lines.push('FAIL ' + e.stack)).finally(() => {
+  document.getElementById('out').textContent = lines.join('\n') + '\nDONE';
+});
+</script>

@@ -1,0 +1,63 @@
+:root { --me: #1433e6; --you: #d23c00; --ink: #15161a; --paper: #f5f5f1; --line: #c9c9c2; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0 auto; max-width: 760px; padding: 0 14px 32px; background: var(--paper); color: var(--ink);
+  font: 16px/1.5 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 14px 0 8px; }
+h1 { margin: 0; font-size: 28px; font-weight: 900; }
+button, select { font: inherit; font-size: 15px; min-height: 40px; padding: 6px 12px; border: 1px solid var(--ink);
+  border-radius: 8px; background: #fff; color: var(--ink); }
+button { cursor: pointer; font-weight: 700; }
+:focus-visible { outline: 3px solid #ffb300; outline-offset: 2px; }
+.intro { margin: 0 0 10px; }
+.coach { display: flex; gap: 10px; align-items: center; justify-content: space-between; margin: 0 0 10px; padding: 10px 12px;
+  background: #ffe08a; border-radius: 10px; }
+.coach p { margin: 0; font-weight: 700; }
+.coach button { flex: none; font-size: 13px; }
+.hint .card { box-shadow: 0 0 0 3px #ffb300; }
+.demo { margin: 0 0 10px; padding: 8px 12px; background: #ffe08a; border-radius: 8px; font-size: 14px; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.bar label { font-size: 14px; }
+#daily { background: var(--ink); color: #fff; }
+.score { display: flex; justify-content: space-between; align-items: baseline; margin-top: 14px; font-weight: 700; }
+.score b { font-size: 32px; font-variant-numeric: tabular-nums; }
+.me { color: var(--me); } .you { color: var(--you); }
+#mode { font-size: 14px; }
+#status { margin: 2px 0 8px; min-height: 48px; text-align: center; font-size: 15px; }
+#board { display: block; width: 100%; max-width: 600px; margin: 0 auto; }
+#board text { text-anchor: middle; font-size: 14px; font-weight: 700; fill: #fff; pointer-events: none; }
+.cell polygon { fill: #e4e4dd; stroke: var(--line); stroke-width: 1; }
+.cell.p0 polygon { fill: var(--me); } .cell.p1 polygon { fill: var(--you); }
+.cell.open { cursor: pointer; }
+.cell.open polygon { fill: #fff; stroke: var(--me); stroke-width: 2; }
+.cell.open:hover polygon, .cell.open:focus polygon { fill: #dfe4ff; }
+.cell:focus { outline: none; } .cell:focus-visible polygon { stroke: #ffb300; stroke-width: 5; }
+#board .gain { fill: var(--me); font-size: 22px; }
+#board .loss { fill: var(--you); font-size: 11px; }
+.flip polygon { animation: flip .6s ease-out; }
+@keyframes flip { from { fill: #fff; } }
+.judge { pointer-events: none; }
+.judge rect { stroke: var(--paper); stroke-width: 2; }
+.judge.win rect { stroke: #ffb300; stroke-width: 4; } .judge.lose { opacity: .45; }
+#board .judge text { font-size: 10px; }
+.handtitle { font-size: 15px; margin: 14px 0 6px; }
+.hand { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.card { display: block; min-width: 0; padding: 8px; text-align: left; background: #fff; border: 2px solid var(--line);
+  border-radius: 10px; font-weight: 400; font-size: 12px; }
+.card strong { display: block; font-size: 14px; line-height: 1.25; min-height: 35px; overflow-wrap: anywhere; }
+button.card { border-color: var(--me); color: var(--ink); }
+button.card:disabled { cursor: wait; }
+.card.on { background: #dfe4ff; box-shadow: 0 0 0 2px var(--me); }
+.row { display: grid; grid-template-columns: 44px 1fr 32px; gap: 4px; align-items: center; font-size: 11px; line-height: 1.5; }
+.track { height: 6px; background: #e4e4dd; border-radius: 3px; overflow: hidden; }
+.track i { display: block; height: 100%; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.result { margin: 0 0 14px; padding: 14px; background: #fff; border: 2px solid var(--ink); border-radius: 12px; }
+.result h2 { margin: 0; font-size: 26px; }
+.result ul { margin: 8px 0 12px; padding-left: 20px; }
+footer { margin-top: 26px; font-size: 13px; color: #4c4d52; }
+footer a { color: var(--me); }
+dialog { max-width: 460px; border: 2px solid var(--ink); border-radius: 12px; }
+dialog::backdrop { background: rgba(0, 0, 0, .5); }
+@media (max-width: 640px) { .hand { grid-template-columns: repeat(2, 1fr); } .card strong { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .flip polygon { animation: none; } }

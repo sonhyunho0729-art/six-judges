@@ -1,0 +1,2185 @@
+{
+ "source": "GenRank.com",
+ "window": {
+  "from_week": "2026-12-06",
+  "to_week": "2026-12-27"
+ },
+ "categories": [
+  {
+   "key": "places-cafes",
+   "name": "카페 및 베이커리",
+   "models": [
+    {
+     "id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna"
+    },
+    {
+     "id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite"
+    },
+    {
+     "id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews"
+    },
+    {
+     "id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab"
+    }
+   ],
+   "brands": [
+    {
+     "name": "컴포즈커피",
+     "rank": 1,
+     "rates": {
+      "openai/gpt-6-luna": 0.25,
+      "serpapi/naver-ai-overview": 0.4062,
+      "anthropic/claude-haiku-5.5": 0.3125,
+      "google/gemini-3.5-flash-lite": 0.3438,
+      "serpapi/google-ai-overview": 0.3125,
+      "serpapi/naver-ai-mode": 0.1562
+     }
+    },
+    {
+     "name": "투썸",
+     "rank": 2,
+     "rates": {
+      "openai/gpt-6-luna": 0.2188,
+      "serpapi/naver-ai-overview": 0.3438,
+      "anthropic/claude-haiku-5.5": 0.375,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.3125,
+      "serpapi/naver-ai-mode": 0.1875
+     }
+    },
+    {
+     "name": "메가커피",
+     "rank": 3,
+     "rates": {
+      "openai/gpt-6-luna": 0.1875,
+      "serpapi/naver-ai-overview": 0.25,
+      "anthropic/claude-haiku-5.5": 0.2812,
+      "google/gemini-3.5-flash-lite": 0.2812,
+      "serpapi/google-ai-overview": 0.2188,
+      "serpapi/naver-ai-mode": 0.1875
+     }
+    },
+    {
+     "name": "빽다방",
+     "rank": 4,
+     "rates": {
+      "openai/gpt-6-luna": 0.1875,
+      "serpapi/naver-ai-overview": 0.4062,
+      "anthropic/claude-haiku-5.5": 0.3125,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.2812,
+      "serpapi/naver-ai-mode": 0.0938
+     }
+    },
+    {
+     "name": "성심당",
+     "rank": 5,
+     "rates": {
+      "openai/gpt-6-luna": 0.1562,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.1875,
+      "google/gemini-3.5-flash-lite": 0.2188,
+      "serpapi/google-ai-overview": 0.1875,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "더벤티",
+     "rank": 6,
+     "rates": {
+      "openai/gpt-6-luna": 0.25,
+      "serpapi/naver-ai-overview": 0.1562,
+      "anthropic/claude-haiku-5.5": 0.1875,
+      "google/gemini-3.5-flash-lite": 0.1562,
+      "serpapi/google-ai-overview": 0.1875,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "이성당",
+     "rank": 7,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.1562,
+      "anthropic/claude-haiku-5.5": 0.1562,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.1562,
+      "serpapi/naver-ai-mode": 0.0625
+     }
+    },
+    {
+     "name": "뚜레쥬르",
+     "rank": 8,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.1875,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "스타벅스",
+     "rank": 9,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.1875,
+      "anthropic/claude-haiku-5.5": 0.2812,
+      "google/gemini-3.5-flash-lite": 0.0938,
+      "serpapi/google-ai-overview": 0.2188,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "이디야",
+     "rank": 10,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.1562,
+      "anthropic/claude-haiku-5.5": 0.25,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.1562,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "메가엠지씨커피",
+     "rank": 11,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.0625,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0625
+     }
+    },
+    {
+     "name": "삼송빵집",
+     "rank": 12,
+     "rates": {
+      "openai/gpt-6-luna": 0.1875,
+      "serpapi/naver-ai-overview": 0.0625,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "폴바셋",
+     "rank": 13,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.1875,
+      "anthropic/claude-haiku-5.5": 0.0312,
+      "google/gemini-3.5-flash-lite": 0.0938,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0625
+     }
+    },
+    {
+     "name": "파리바게뜨",
+     "rank": 14,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.0938,
+      "anthropic/claude-haiku-5.5": 0.1875,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "블루보틀",
+     "rank": 15,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.1562,
+      "anthropic/claude-haiku-5.5": 0.0,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0625
+     }
+    },
+    {
+     "name": "테라로사",
+     "rank": 16,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.1562,
+      "anthropic/claude-haiku-5.5": 0.0,
+      "google/gemini-3.5-flash-lite": 0.1875,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "맘모스베이커리",
+     "rank": 17,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0938,
+      "anthropic/claude-haiku-5.5": 0.0312,
+      "google/gemini-3.5-flash-lite": 0.0938,
+      "serpapi/google-ai-overview": 0.0312,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "태극당",
+     "rank": 18,
+     "rates": {
+      "openai/gpt-6-luna": 0.0312,
+      "serpapi/naver-ai-overview": 0.0312,
+      "anthropic/claude-haiku-5.5": 0.1562,
+      "google/gemini-3.5-flash-lite": 0.0938,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "디저트39",
+     "rank": 19,
+     "rates": {
+      "openai/gpt-6-luna": 0.1875,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.0625,
+      "google/gemini-3.5-flash-lite": 0.0625,
+      "serpapi/google-ai-overview": 0.0625,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "노티드",
+     "rank": 20,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.0312,
+      "google/gemini-3.5-flash-lite": 0.0312,
+      "serpapi/google-ai-overview": 0.0312,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "key": "services-restaurant-brands",
+   "name": "외식 프랜차이즈",
+   "models": [
+    {
+     "id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna"
+    },
+    {
+     "id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite"
+    },
+    {
+     "id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews"
+    },
+    {
+     "id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab"
+    }
+   ],
+   "brands": [
+    {
+     "name": "맘스터치",
+     "rank": 1,
+     "rates": {
+      "openai/gpt-6-luna": 0.2188,
+      "serpapi/naver-ai-overview": 0.2188,
+      "anthropic/claude-haiku-5.5": 0.25,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.1875,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "버거킹",
+     "rank": 2,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "샐러디",
+     "rank": 3,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "BBQ",
+     "rank": 4,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.0312,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "탕화쿵푸마라탕",
+     "rank": 5,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "bhc",
+     "rank": 6,
+     "rates": {
+      "openai/gpt-6-luna": 0.1562,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "동대문 엽기떡볶이",
+     "rank": 7,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "파파존스",
+     "rank": 8,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0625
+     }
+    },
+    {
+     "name": "교촌치킨",
+     "rank": 9,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.2188,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "신전떡볶이",
+     "rank": 10,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "메가커피",
+     "rank": 11,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0938,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.0938,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "가장맛있는족발",
+     "rank": 12,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "도미노피자",
+     "rank": 13,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0625
+     }
+    },
+    {
+     "name": "굽네치킨",
+     "rank": 14,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0938,
+      "anthropic/claude-haiku-5.5": 0.1562,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "청년다방 (떡볶이 프랜차이즈)",
+     "rank": 15,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0938,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0625,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "라화쿵푸",
+     "rank": 16,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.0312,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0625,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "맥도날드",
+     "rank": 17,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0938
+     }
+    },
+    {
+     "name": "마왕족발",
+     "rank": 18,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.0938,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "처갓집양념치킨",
+     "rank": 19,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.1562,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "피자스쿨",
+     "rank": 20,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.0312,
+      "anthropic/claude-haiku-5.5": 0.1562,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    }
+   ]
+  },
+  {
+   "key": "services-travel-airlines",
+   "name": "항공사",
+   "models": [
+    {
+     "id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna"
+    },
+    {
+     "id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite"
+    },
+    {
+     "id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews"
+    },
+    {
+     "id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab"
+    }
+   ],
+   "brands": [
+    {
+     "name": "Singapore Airlines",
+     "rank": 1,
+     "rates": {
+      "openai/gpt-6-luna": 0.625,
+      "serpapi/naver-ai-overview": 0.5833,
+      "anthropic/claude-haiku-5.5": 0.7083,
+      "google/gemini-3.5-flash-lite": 0.6667,
+      "serpapi/google-ai-overview": 0.6667,
+      "serpapi/naver-ai-mode": 0.6667
+     }
+    },
+    {
+     "name": "Qatar Airways",
+     "rank": 2,
+     "rates": {
+      "openai/gpt-6-luna": 0.5,
+      "serpapi/naver-ai-overview": 0.4583,
+      "anthropic/claude-haiku-5.5": 0.6667,
+      "google/gemini-3.5-flash-lite": 0.7083,
+      "serpapi/google-ai-overview": 0.4583,
+      "serpapi/naver-ai-mode": 0.5
+     }
+    },
+    {
+     "name": "Korean Air",
+     "rank": 3,
+     "rates": {
+      "openai/gpt-6-luna": 0.6667,
+      "serpapi/naver-ai-overview": 0.5,
+      "anthropic/claude-haiku-5.5": 0.5,
+      "google/gemini-3.5-flash-lite": 0.7083,
+      "serpapi/google-ai-overview": 0.6667,
+      "serpapi/naver-ai-mode": 0.625
+     }
+    },
+    {
+     "name": "Cathay Pacific",
+     "rank": 4,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.375,
+      "anthropic/claude-haiku-5.5": 0.4583,
+      "google/gemini-3.5-flash-lite": 0.5417,
+      "serpapi/google-ai-overview": 0.2917,
+      "serpapi/naver-ai-mode": 0.2917
+     }
+    },
+    {
+     "name": "제주항공",
+     "rank": 5,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.4167,
+      "anthropic/claude-haiku-5.5": 0.2083,
+      "google/gemini-3.5-flash-lite": 0.2083,
+      "serpapi/google-ai-overview": 0.2917,
+      "serpapi/naver-ai-mode": 0.375
+     }
+    },
+    {
+     "name": "튀르키예항공",
+     "rank": 6,
+     "rates": {
+      "openai/gpt-6-luna": 0.1667,
+      "serpapi/naver-ai-overview": 0.2083,
+      "anthropic/claude-haiku-5.5": 0.3333,
+      "google/gemini-3.5-flash-lite": 0.5417,
+      "serpapi/google-ai-overview": 0.2917,
+      "serpapi/naver-ai-mode": 0.1667
+     }
+    },
+    {
+     "name": "에어부산",
+     "rank": 7,
+     "rates": {
+      "openai/gpt-6-luna": 0.2083,
+      "serpapi/naver-ai-overview": 0.3333,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.2083,
+      "serpapi/google-ai-overview": 0.2083,
+      "serpapi/naver-ai-mode": 0.1667
+     }
+    },
+    {
+     "name": "아시아나항공",
+     "rank": 8,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.2917,
+      "anthropic/claude-haiku-5.5": 0.1667,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.25,
+      "serpapi/naver-ai-mode": 0.25
+     }
+    },
+    {
+     "name": "에미레이트항공",
+     "rank": 9,
+     "rates": {
+      "openai/gpt-6-luna": 0.0417,
+      "serpapi/naver-ai-overview": 0.0833,
+      "anthropic/claude-haiku-5.5": 0.3333,
+      "google/gemini-3.5-flash-lite": 0.5,
+      "serpapi/google-ai-overview": 0.25,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "ANA All Nippon Airways",
+     "rank": 10,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.375,
+      "google/gemini-3.5-flash-lite": 0.5,
+      "serpapi/google-ai-overview": 0.4167,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "진에어",
+     "rank": 11,
+     "rates": {
+      "openai/gpt-6-luna": 0.1667,
+      "serpapi/naver-ai-overview": 0.1667,
+      "anthropic/claude-haiku-5.5": 0.0417,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.1667,
+      "serpapi/naver-ai-mode": 0.1667
+     }
+    },
+    {
+     "name": "일본항공",
+     "rank": 12,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.2083,
+      "anthropic/claude-haiku-5.5": 0.2083,
+      "google/gemini-3.5-flash-lite": 0.3333,
+      "serpapi/google-ai-overview": 0.0833,
+      "serpapi/naver-ai-mode": 0.0417
+     }
+    },
+    {
+     "name": "에어프랑스",
+     "rank": 13,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.2083,
+      "anthropic/claude-haiku-5.5": 0.0,
+      "google/gemini-3.5-flash-lite": 0.4167,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "델타 항공",
+     "rank": 14,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0417,
+      "anthropic/claude-haiku-5.5": 0.2917,
+      "google/gemini-3.5-flash-lite": 0.1667,
+      "serpapi/google-ai-overview": 0.2083,
+      "serpapi/naver-ai-mode": 0.0833
+     }
+    },
+    {
+     "name": "에어프레미아",
+     "rank": 15,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.25,
+      "anthropic/claude-haiku-5.5": 0.0833,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.2083,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "EVA Air",
+     "rank": 16,
+     "rates": {
+      "openai/gpt-6-luna": 0.0417,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.1667,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.1667,
+      "serpapi/naver-ai-mode": 0.2083
+     }
+    },
+    {
+     "name": "티웨이항공",
+     "rank": 17,
+     "rates": {
+      "openai/gpt-6-luna": 0.0417,
+      "serpapi/naver-ai-overview": 0.1667,
+      "anthropic/claude-haiku-5.5": 0.0,
+      "google/gemini-3.5-flash-lite": 0.1667,
+      "serpapi/google-ai-overview": 0.1667,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "아에로멕시코",
+     "rank": 18,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0417,
+      "anthropic/claude-haiku-5.5": 0.0,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0417,
+      "serpapi/naver-ai-mode": 0.0833
+     }
+    },
+    {
+     "name": "에어아시아",
+     "rank": 19,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0833,
+      "anthropic/claude-haiku-5.5": 0.1667,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0417,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "스쿠트 항공",
+     "rank": 20,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0417,
+      "anthropic/claude-haiku-5.5": 0.2917,
+      "google/gemini-3.5-flash-lite": 0.0833,
+      "serpapi/google-ai-overview": 0.0417,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "key": "services-travel-booking",
+   "name": "여행사 및 예약 플랫폼",
+   "models": [
+    {
+     "id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna"
+    },
+    {
+     "id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite"
+    },
+    {
+     "id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews"
+    },
+    {
+     "id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab"
+    }
+   ],
+   "brands": [
+    {
+     "name": "여기어때",
+     "rank": 1,
+     "rates": {
+      "openai/gpt-6-luna": 0.3571,
+      "serpapi/naver-ai-overview": 0.4286,
+      "anthropic/claude-haiku-5.5": 0.2857,
+      "google/gemini-3.5-flash-lite": 0.5357,
+      "serpapi/google-ai-overview": 0.3214,
+      "serpapi/naver-ai-mode": 0.3214
+     }
+    },
+    {
+     "name": "trip.com",
+     "rank": 2,
+     "rates": {
+      "openai/gpt-6-luna": 0.2143,
+      "serpapi/naver-ai-overview": 0.4286,
+      "anthropic/claude-haiku-5.5": 0.4643,
+      "google/gemini-3.5-flash-lite": 0.6071,
+      "serpapi/google-ai-overview": 0.5714,
+      "serpapi/naver-ai-mode": 0.3929
+     }
+    },
+    {
+     "name": "아고다",
+     "rank": 3,
+     "rates": {
+      "openai/gpt-6-luna": 0.3214,
+      "serpapi/naver-ai-overview": 0.4286,
+      "anthropic/claude-haiku-5.5": 0.3571,
+      "google/gemini-3.5-flash-lite": 0.4286,
+      "serpapi/google-ai-overview": 0.3571,
+      "serpapi/naver-ai-mode": 0.4286
+     }
+    },
+    {
+     "name": "스카이스캐너",
+     "rank": 4,
+     "rates": {
+      "openai/gpt-6-luna": 0.2857,
+      "serpapi/naver-ai-overview": 0.1786,
+      "anthropic/claude-haiku-5.5": 0.3571,
+      "google/gemini-3.5-flash-lite": 0.4286,
+      "serpapi/google-ai-overview": 0.3571,
+      "serpapi/naver-ai-mode": 0.3214
+     }
+    },
+    {
+     "name": "하나투어",
+     "rank": 5,
+     "rates": {
+      "openai/gpt-6-luna": 0.1786,
+      "serpapi/naver-ai-overview": 0.1786,
+      "anthropic/claude-haiku-5.5": 0.2857,
+      "google/gemini-3.5-flash-lite": 0.2857,
+      "serpapi/google-ai-overview": 0.2857,
+      "serpapi/naver-ai-mode": 0.2143
+     }
+    },
+    {
+     "name": "야놀자",
+     "rank": 6,
+     "rates": {
+      "openai/gpt-6-luna": 0.2143,
+      "serpapi/naver-ai-overview": 0.2857,
+      "anthropic/claude-haiku-5.5": 0.3214,
+      "google/gemini-3.5-flash-lite": 0.3571,
+      "serpapi/google-ai-overview": 0.2143,
+      "serpapi/naver-ai-mode": 0.1786
+     }
+    },
+    {
+     "name": "부킹닷컴 (Booking.com)",
+     "rank": 7,
+     "rates": {
+      "openai/gpt-6-luna": 0.1071,
+      "serpapi/naver-ai-overview": 0.25,
+      "anthropic/claude-haiku-5.5": 0.4286,
+      "google/gemini-3.5-flash-lite": 0.3929,
+      "serpapi/google-ai-overview": 0.1786,
+      "serpapi/naver-ai-mode": 0.2143
+     }
+    },
+    {
+     "name": "마이리얼트립",
+     "rank": 8,
+     "rates": {
+      "openai/gpt-6-luna": 0.1429,
+      "serpapi/naver-ai-overview": 0.1786,
+      "anthropic/claude-haiku-5.5": 0.25,
+      "google/gemini-3.5-flash-lite": 0.3214,
+      "serpapi/google-ai-overview": 0.4286,
+      "serpapi/naver-ai-mode": 0.1071
+     }
+    },
+    {
+     "name": "Google Flights",
+     "rank": 9,
+     "rates": {
+      "openai/gpt-6-luna": 0.1429,
+      "serpapi/naver-ai-overview": 0.1429,
+      "anthropic/claude-haiku-5.5": 0.2857,
+      "google/gemini-3.5-flash-lite": 0.2857,
+      "serpapi/google-ai-overview": 0.1429,
+      "serpapi/naver-ai-mode": 0.1429
+     }
+    },
+    {
+     "name": "클룩",
+     "rank": 10,
+     "rates": {
+      "openai/gpt-6-luna": 0.1429,
+      "serpapi/naver-ai-overview": 0.1429,
+      "anthropic/claude-haiku-5.5": 0.2143,
+      "google/gemini-3.5-flash-lite": 0.2143,
+      "serpapi/google-ai-overview": 0.2857,
+      "serpapi/naver-ai-mode": 0.2143
+     }
+    },
+    {
+     "name": "팜투어",
+     "rank": 11,
+     "rates": {
+      "openai/gpt-6-luna": 0.1429,
+      "serpapi/naver-ai-overview": 0.1071,
+      "anthropic/claude-haiku-5.5": 0.1429,
+      "google/gemini-3.5-flash-lite": 0.1429,
+      "serpapi/google-ai-overview": 0.1429,
+      "serpapi/naver-ai-mode": 0.1071
+     }
+    },
+    {
+     "name": "네이버 항공권",
+     "rank": 12,
+     "rates": {
+      "openai/gpt-6-luna": 0.1786,
+      "serpapi/naver-ai-overview": 0.1071,
+      "anthropic/claude-haiku-5.5": 0.1429,
+      "google/gemini-3.5-flash-lite": 0.2143,
+      "serpapi/google-ai-overview": 0.1429,
+      "serpapi/naver-ai-mode": 0.1786
+     }
+    },
+    {
+     "name": "NOL (공연·여가 예약 플랫폼)",
+     "rank": 13,
+     "rates": {
+      "openai/gpt-6-luna": 0.1429,
+      "serpapi/naver-ai-overview": 0.1071,
+      "anthropic/claude-haiku-5.5": 0.0,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.1786,
+      "serpapi/naver-ai-mode": 0.2857
+     }
+    },
+    {
+     "name": "모두투어",
+     "rank": 14,
+     "rates": {
+      "openai/gpt-6-luna": 0.1071,
+      "serpapi/naver-ai-overview": 0.1071,
+      "anthropic/claude-haiku-5.5": 0.1786,
+      "google/gemini-3.5-flash-lite": 0.2143,
+      "serpapi/google-ai-overview": 0.1786,
+      "serpapi/naver-ai-mode": 0.1071
+     }
+    },
+    {
+     "name": "GetYourGuide",
+     "rank": 15,
+     "rates": {
+      "openai/gpt-6-luna": 0.1429,
+      "serpapi/naver-ai-overview": 0.1786,
+      "anthropic/claude-haiku-5.5": 0.1429,
+      "google/gemini-3.5-flash-lite": 0.1429,
+      "serpapi/google-ai-overview": 0.1429,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "허니문리조트",
+     "rank": 16,
+     "rates": {
+      "openai/gpt-6-luna": 0.1429,
+      "serpapi/naver-ai-overview": 0.1071,
+      "anthropic/claude-haiku-5.5": 0.1071,
+      "google/gemini-3.5-flash-lite": 0.0714,
+      "serpapi/google-ai-overview": 0.1429,
+      "serpapi/naver-ai-mode": 0.1071
+     }
+    },
+    {
+     "name": "에어비앤비",
+     "rank": 17,
+     "rates": {
+      "openai/gpt-6-luna": 0.1071,
+      "serpapi/naver-ai-overview": 0.1429,
+      "anthropic/claude-haiku-5.5": 0.1786,
+      "google/gemini-3.5-flash-lite": 0.1071,
+      "serpapi/google-ai-overview": 0.1071,
+      "serpapi/naver-ai-mode": 0.0357
+     }
+    },
+    {
+     "name": "Viator",
+     "rank": 18,
+     "rates": {
+      "openai/gpt-6-luna": 0.1071,
+      "serpapi/naver-ai-overview": 0.1429,
+      "anthropic/claude-haiku-5.5": 0.1429,
+      "google/gemini-3.5-flash-lite": 0.1429,
+      "serpapi/google-ai-overview": 0.0714,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "호텔스컴바인",
+     "rank": 19,
+     "rates": {
+      "openai/gpt-6-luna": 0.0714,
+      "serpapi/naver-ai-overview": 0.1429,
+      "anthropic/claude-haiku-5.5": 0.1071,
+      "google/gemini-3.5-flash-lite": 0.2857,
+      "serpapi/google-ai-overview": 0.0357,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "노랑풍선",
+     "rank": 20,
+     "rates": {
+      "openai/gpt-6-luna": 0.0714,
+      "serpapi/naver-ai-overview": 0.0714,
+      "anthropic/claude-haiku-5.5": 0.1429,
+      "google/gemini-3.5-flash-lite": 0.1786,
+      "serpapi/google-ai-overview": 0.1429,
+      "serpapi/naver-ai-mode": 0.1429
+     }
+    }
+   ]
+  },
+  {
+   "key": "services-financial-banks",
+   "name": "은행 및 뱅킹",
+   "models": [
+    {
+     "id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna"
+    },
+    {
+     "id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite"
+    },
+    {
+     "id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews"
+    },
+    {
+     "id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab"
+    }
+   ],
+   "brands": [
+    {
+     "name": "카카오뱅크",
+     "rank": 1,
+     "rates": {
+      "openai/gpt-6-luna": 0.4286,
+      "serpapi/naver-ai-overview": 0.5357,
+      "anthropic/claude-haiku-5.5": 0.9286,
+      "google/gemini-3.5-flash-lite": 0.7857,
+      "serpapi/google-ai-overview": 0.6786,
+      "serpapi/naver-ai-mode": 0.4286
+     }
+    },
+    {
+     "name": "토스뱅크",
+     "rank": 2,
+     "rates": {
+      "openai/gpt-6-luna": 0.4643,
+      "serpapi/naver-ai-overview": 0.5,
+      "anthropic/claude-haiku-5.5": 0.7143,
+      "google/gemini-3.5-flash-lite": 0.8214,
+      "serpapi/google-ai-overview": 0.6071,
+      "serpapi/naver-ai-mode": 0.4643
+     }
+    },
+    {
+     "name": "KB국민은행",
+     "rank": 3,
+     "rates": {
+      "openai/gpt-6-luna": 0.25,
+      "serpapi/naver-ai-overview": 0.3214,
+      "anthropic/claude-haiku-5.5": 0.5714,
+      "google/gemini-3.5-flash-lite": 0.7143,
+      "serpapi/google-ai-overview": 0.6071,
+      "serpapi/naver-ai-mode": 0.5714
+     }
+    },
+    {
+     "name": "신한은행",
+     "rank": 4,
+     "rates": {
+      "openai/gpt-6-luna": 0.25,
+      "serpapi/naver-ai-overview": 0.1429,
+      "anthropic/claude-haiku-5.5": 0.5357,
+      "google/gemini-3.5-flash-lite": 0.6429,
+      "serpapi/google-ai-overview": 0.6071,
+      "serpapi/naver-ai-mode": 0.2143
+     }
+    },
+    {
+     "name": "하나은행",
+     "rank": 5,
+     "rates": {
+      "openai/gpt-6-luna": 0.2143,
+      "serpapi/naver-ai-overview": 0.1071,
+      "anthropic/claude-haiku-5.5": 0.4286,
+      "google/gemini-3.5-flash-lite": 0.4643,
+      "serpapi/google-ai-overview": 0.2857,
+      "serpapi/naver-ai-mode": 0.4643
+     }
+    },
+    {
+     "name": "케이뱅크",
+     "rank": 6,
+     "rates": {
+      "openai/gpt-6-luna": 0.1071,
+      "serpapi/naver-ai-overview": 0.1429,
+      "anthropic/claude-haiku-5.5": 0.4643,
+      "google/gemini-3.5-flash-lite": 0.5,
+      "serpapi/google-ai-overview": 0.25,
+      "serpapi/naver-ai-mode": 0.3929
+     }
+    },
+    {
+     "name": "우리은행",
+     "rank": 7,
+     "rates": {
+      "openai/gpt-6-luna": 0.1071,
+      "serpapi/naver-ai-overview": 0.1071,
+      "anthropic/claude-haiku-5.5": 0.2857,
+      "google/gemini-3.5-flash-lite": 0.1786,
+      "serpapi/google-ai-overview": 0.25,
+      "serpapi/naver-ai-mode": 0.3214
+     }
+    },
+    {
+     "name": "NH농협은행",
+     "rank": 8,
+     "rates": {
+      "openai/gpt-6-luna": 0.0714,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.1786,
+      "google/gemini-3.5-flash-lite": 0.3214,
+      "serpapi/google-ai-overview": 0.3214,
+      "serpapi/naver-ai-mode": 0.1786
+     }
+    },
+    {
+     "name": "전북은행",
+     "rank": 9,
+     "rates": {
+      "openai/gpt-6-luna": 0.1071,
+      "serpapi/naver-ai-overview": 0.0357,
+      "anthropic/claude-haiku-5.5": 0.1429,
+      "google/gemini-3.5-flash-lite": 0.2143,
+      "serpapi/google-ai-overview": 0.2143,
+      "serpapi/naver-ai-mode": 0.1429
+     }
+    },
+    {
+     "name": "다올저축은행",
+     "rank": 10,
+     "rates": {
+      "openai/gpt-6-luna": 0.1429,
+      "serpapi/naver-ai-overview": 0.0357,
+      "anthropic/claude-haiku-5.5": 0.1429,
+      "google/gemini-3.5-flash-lite": 0.1071,
+      "serpapi/google-ai-overview": 0.0357,
+      "serpapi/naver-ai-mode": 0.1071
+     }
+    },
+    {
+     "name": "IBK기업은행",
+     "rank": 11,
+     "rates": {
+      "openai/gpt-6-luna": 0.1071,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.3214,
+      "google/gemini-3.5-flash-lite": 0.1786,
+      "serpapi/google-ai-overview": 0.1071,
+      "serpapi/naver-ai-mode": 0.0357
+     }
+    },
+    {
+     "name": "KB저축은행",
+     "rank": 12,
+     "rates": {
+      "openai/gpt-6-luna": 0.0714,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.1786,
+      "google/gemini-3.5-flash-lite": 0.0714,
+      "serpapi/google-ai-overview": 0.1071,
+      "serpapi/naver-ai-mode": 0.1071
+     }
+    },
+    {
+     "name": "SC제일은행",
+     "rank": 13,
+     "rates": {
+      "openai/gpt-6-luna": 0.1429,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.0714,
+      "google/gemini-3.5-flash-lite": 0.1429,
+      "serpapi/google-ai-overview": 0.1429,
+      "serpapi/naver-ai-mode": 0.1071
+     }
+    },
+    {
+     "name": "OK저축은행",
+     "rank": 14,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.1786,
+      "google/gemini-3.5-flash-lite": 0.1429,
+      "serpapi/google-ai-overview": 0.2143,
+      "serpapi/naver-ai-mode": 0.1071
+     }
+    },
+    {
+     "name": "HB저축은행",
+     "rank": 15,
+     "rates": {
+      "openai/gpt-6-luna": 0.1071,
+      "serpapi/naver-ai-overview": 0.0357,
+      "anthropic/claude-haiku-5.5": 0.0714,
+      "google/gemini-3.5-flash-lite": 0.0714,
+      "serpapi/google-ai-overview": 0.0357,
+      "serpapi/naver-ai-mode": 0.1786
+     }
+    },
+    {
+     "name": "우리",
+     "rank": 16,
+     "rates": {
+      "openai/gpt-6-luna": 0.0714,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.0357,
+      "google/gemini-3.5-flash-lite": 0.2143,
+      "serpapi/google-ai-overview": 0.0714,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "IBK저축은행",
+     "rank": 17,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.25,
+      "google/gemini-3.5-flash-lite": 0.0,
+      "serpapi/google-ai-overview": 0.0357,
+      "serpapi/naver-ai-mode": 0.1429
+     }
+    },
+    {
+     "name": "토스",
+     "rank": 18,
+     "rates": {
+      "openai/gpt-6-luna": 0.0357,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.0357,
+      "google/gemini-3.5-flash-lite": 0.1071,
+      "serpapi/google-ai-overview": 0.0714,
+      "serpapi/naver-ai-mode": 0.0357
+     }
+    },
+    {
+     "name": "교보SBI저축은행",
+     "rank": 19,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.0714,
+      "google/gemini-3.5-flash-lite": 0.1071,
+      "serpapi/google-ai-overview": 0.1429,
+      "serpapi/naver-ai-mode": 0.1429
+     }
+    },
+    {
+     "name": "광주은행",
+     "rank": 20,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0357,
+      "anthropic/claude-haiku-5.5": 0.0357,
+      "google/gemini-3.5-flash-lite": 0.0357,
+      "serpapi/google-ai-overview": 0.1786,
+      "serpapi/naver-ai-mode": 0.0714
+     }
+    }
+   ]
+  },
+  {
+   "key": "services-financial-creditcards",
+   "name": "신용카드",
+   "models": [
+    {
+     "id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna"
+    },
+    {
+     "id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite"
+    },
+    {
+     "id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews"
+    },
+    {
+     "id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab"
+    }
+   ],
+   "brands": [
+    {
+     "name": "신한카드 Mr.Life",
+     "rank": 1,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.1875,
+      "anthropic/claude-haiku-5.5": 0.3125,
+      "google/gemini-3.5-flash-lite": 0.375,
+      "serpapi/google-ai-overview": 0.3125,
+      "serpapi/naver-ai-mode": 0.1875
+     }
+    },
+    {
+     "name": "신한카드 Deep Oil",
+     "rank": 2,
+     "rates": {
+      "openai/gpt-6-luna": 0.1562,
+      "serpapi/naver-ai-overview": 0.1562,
+      "anthropic/claude-haiku-5.5": 0.3125,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.2812,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "삼성카드 & MILEAGE PLATINUM (스카이패스)",
+     "rank": 3,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.1562,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.1875,
+      "serpapi/naver-ai-mode": 0.25
+     }
+    },
+    {
+     "name": "하나 트래블로그",
+     "rank": 4,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.1562,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0625,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "우리 카드의정석 2 SUPER",
+     "rank": 5,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.0938,
+      "serpapi/google-ai-overview": 0.1562,
+      "serpapi/naver-ai-mode": 0.0938
+     }
+    },
+    {
+     "name": "현대카드 ZERO Edition3 (할인형)",
+     "rank": 6,
+     "rates": {
+      "openai/gpt-6-luna": 0.2188,
+      "serpapi/naver-ai-overview": 0.1562,
+      "anthropic/claude-haiku-5.5": 0.0625,
+      "google/gemini-3.5-flash-lite": 0.0625,
+      "serpapi/google-ai-overview": 0.0,
+      "serpapi/naver-ai-mode": 0.0625
+     }
+    },
+    {
+     "name": "신한 SOL트래블 체크",
+     "rank": 7,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "케이뱅크 ONE 체크카드",
+     "rank": 8,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0625,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "삼성 iD SIMPLE",
+     "rank": 9,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.3438,
+      "google/gemini-3.5-flash-lite": 0.0,
+      "serpapi/google-ai-overview": 0.0,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "트래블월렛",
+     "rank": 10,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.0312,
+      "serpapi/google-ai-overview": 0.0625,
+      "serpapi/naver-ai-mode": 0.0625
+     }
+    },
+    {
+     "name": "신한카드 Air One",
+     "rank": 11,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.0312,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0938
+     }
+    },
+    {
+     "name": "KB Youth Club 체크카드",
+     "rank": 12,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.0625,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0312,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "우리 카드의정석 EVERY MILE SKYPASS",
+     "rank": 13,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.0938,
+      "anthropic/claude-haiku-5.5": 0.0625,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0938
+     }
+    },
+    {
+     "name": "KB국민 굿데이카드",
+     "rank": 14,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.2188,
+      "anthropic/claude-haiku-5.5": 0.0938,
+      "google/gemini-3.5-flash-lite": 0.0,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "KB국민 트래블러스 체크",
+     "rank": 15,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.1562,
+      "google/gemini-3.5-flash-lite": 0.1562,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "롯데카드 LOCA LIKIT 1.5",
+     "rank": 16,
+     "rates": {
+      "openai/gpt-6-luna": 0.0312,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.0312,
+      "google/gemini-3.5-flash-lite": 0.1875,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0625
+     }
+    },
+    {
+     "name": "노리2 체크카드",
+     "rank": 17,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.0312,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.0625,
+      "serpapi/google-ai-overview": 0.0625,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "롯데카드 디지로카 London",
+     "rank": 18,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0312,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.1562,
+      "serpapi/google-ai-overview": 0.3125,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "삼성 iD SELECT ALL 카드",
+     "rank": 19,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.0625,
+      "anthropic/claude-haiku-5.5": 0.0312,
+      "google/gemini-3.5-flash-lite": 0.0938,
+      "serpapi/google-ai-overview": 0.0625,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "토스뱅크 체크카드",
+     "rank": 20,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0625,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.1562,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0938
+     }
+    }
+   ]
+  },
+  {
+   "key": "services-education-online",
+   "name": "인터넷 강의",
+   "models": [
+    {
+     "id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna"
+    },
+    {
+     "id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite"
+    },
+    {
+     "id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews"
+    },
+    {
+     "id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab"
+    }
+   ],
+   "brands": [
+    {
+     "name": "인프런",
+     "rank": 1,
+     "rates": {
+      "openai/gpt-6-luna": 0.1724,
+      "serpapi/naver-ai-overview": 0.2759,
+      "anthropic/claude-haiku-5.5": 0.2414,
+      "google/gemini-3.5-flash-lite": 0.2759,
+      "serpapi/google-ai-overview": 0.2759,
+      "serpapi/naver-ai-mode": 0.2069
+     }
+    },
+    {
+     "name": "클래스101",
+     "rank": 2,
+     "rates": {
+      "openai/gpt-6-luna": 0.2414,
+      "serpapi/naver-ai-overview": 0.2069,
+      "anthropic/claude-haiku-5.5": 0.2759,
+      "google/gemini-3.5-flash-lite": 0.2759,
+      "serpapi/google-ai-overview": 0.2414,
+      "serpapi/naver-ai-mode": 0.1724
+     }
+    },
+    {
+     "name": "패스트캠퍼스",
+     "rank": 3,
+     "rates": {
+      "openai/gpt-6-luna": 0.1724,
+      "serpapi/naver-ai-overview": 0.1379,
+      "anthropic/claude-haiku-5.5": 0.1724,
+      "google/gemini-3.5-flash-lite": 0.3103,
+      "serpapi/google-ai-overview": 0.2414,
+      "serpapi/naver-ai-mode": 0.069
+     }
+    },
+    {
+     "name": "메가스터디",
+     "rank": 4,
+     "rates": {
+      "openai/gpt-6-luna": 0.1379,
+      "serpapi/naver-ai-overview": 0.1379,
+      "anthropic/claude-haiku-5.5": 0.3793,
+      "google/gemini-3.5-flash-lite": 0.2759,
+      "serpapi/google-ai-overview": 0.1724,
+      "serpapi/naver-ai-mode": 0.1379
+     }
+    },
+    {
+     "name": "공단기",
+     "rank": 5,
+     "rates": {
+      "openai/gpt-6-luna": 0.1379,
+      "serpapi/naver-ai-overview": 0.2069,
+      "anthropic/claude-haiku-5.5": 0.1724,
+      "google/gemini-3.5-flash-lite": 0.2069,
+      "serpapi/google-ai-overview": 0.1724,
+      "serpapi/naver-ai-mode": 0.1379
+     }
+    },
+    {
+     "name": "EBSi",
+     "rank": 6,
+     "rates": {
+      "openai/gpt-6-luna": 0.1379,
+      "serpapi/naver-ai-overview": 0.1379,
+      "anthropic/claude-haiku-5.5": 0.1724,
+      "google/gemini-3.5-flash-lite": 0.1379,
+      "serpapi/google-ai-overview": 0.2414,
+      "serpapi/naver-ai-mode": 0.1379
+     }
+    },
+    {
+     "name": "대성마이맥",
+     "rank": 7,
+     "rates": {
+      "openai/gpt-6-luna": 0.1379,
+      "serpapi/naver-ai-overview": 0.1379,
+      "anthropic/claude-haiku-5.5": 0.2414,
+      "google/gemini-3.5-flash-lite": 0.2414,
+      "serpapi/google-ai-overview": 0.2069,
+      "serpapi/naver-ai-mode": 0.1379
+     }
+    },
+    {
+     "name": "이투스",
+     "rank": 8,
+     "rates": {
+      "openai/gpt-6-luna": 0.1379,
+      "serpapi/naver-ai-overview": 0.1379,
+      "anthropic/claude-haiku-5.5": 0.2759,
+      "google/gemini-3.5-flash-lite": 0.2759,
+      "serpapi/google-ai-overview": 0.2414,
+      "serpapi/naver-ai-mode": 0.1379
+     }
+    },
+    {
+     "name": "엠베스트",
+     "rank": 9,
+     "rates": {
+      "openai/gpt-6-luna": 0.1379,
+      "serpapi/naver-ai-overview": 0.1379,
+      "anthropic/claude-haiku-5.5": 0.1724,
+      "google/gemini-3.5-flash-lite": 0.1379,
+      "serpapi/google-ai-overview": 0.1379,
+      "serpapi/naver-ai-mode": 0.1379
+     }
+    },
+    {
+     "name": "해커스공무원",
+     "rank": 10,
+     "rates": {
+      "openai/gpt-6-luna": 0.1034,
+      "serpapi/naver-ai-overview": 0.1379,
+      "anthropic/claude-haiku-5.5": 0.1379,
+      "google/gemini-3.5-flash-lite": 0.2069,
+      "serpapi/google-ai-overview": 0.1724,
+      "serpapi/naver-ai-mode": 0.0345
+     }
+    },
+    {
+     "name": "강남인강",
+     "rank": 11,
+     "rates": {
+      "openai/gpt-6-luna": 0.1034,
+      "serpapi/naver-ai-overview": 0.069,
+      "anthropic/claude-haiku-5.5": 0.3793,
+      "google/gemini-3.5-flash-lite": 0.1724,
+      "serpapi/google-ai-overview": 0.2069,
+      "serpapi/naver-ai-mode": 0.1034
+     }
+    },
+    {
+     "name": "해커스",
+     "rank": 12,
+     "rates": {
+      "openai/gpt-6-luna": 0.1379,
+      "serpapi/naver-ai-overview": 0.0345,
+      "anthropic/claude-haiku-5.5": 0.3103,
+      "google/gemini-3.5-flash-lite": 0.069,
+      "serpapi/google-ai-overview": 0.1034,
+      "serpapi/naver-ai-mode": 0.1034
+     }
+    },
+    {
+     "name": "Udemy",
+     "rank": 13,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.1379,
+      "anthropic/claude-haiku-5.5": 0.2759,
+      "google/gemini-3.5-flash-lite": 0.1379,
+      "serpapi/google-ai-overview": 0.1034,
+      "serpapi/naver-ai-mode": 0.1034
+     }
+    },
+    {
+     "name": "탈잉",
+     "rank": 14,
+     "rates": {
+      "openai/gpt-6-luna": 0.1034,
+      "serpapi/naver-ai-overview": 0.1379,
+      "anthropic/claude-haiku-5.5": 0.2069,
+      "google/gemini-3.5-flash-lite": 0.1034,
+      "serpapi/google-ai-overview": 0.1724,
+      "serpapi/naver-ai-mode": 0.1034
+     }
+    },
+    {
+     "name": "생활코딩",
+     "rank": 15,
+     "rates": {
+      "openai/gpt-6-luna": 0.0345,
+      "serpapi/naver-ai-overview": 0.0345,
+      "anthropic/claude-haiku-5.5": 0.0345,
+      "google/gemini-3.5-flash-lite": 0.0345,
+      "serpapi/google-ai-overview": 0.0345,
+      "serpapi/naver-ai-mode": 0.0345
+     }
+    },
+    {
+     "name": "YBM (인강)",
+     "rank": 16,
+     "rates": {
+      "openai/gpt-6-luna": 0.1379,
+      "serpapi/naver-ai-overview": 0.0345,
+      "anthropic/claude-haiku-5.5": 0.1379,
+      "google/gemini-3.5-flash-lite": 0.1379,
+      "serpapi/google-ai-overview": 0.1379,
+      "serpapi/naver-ai-mode": 0.069
+     }
+    },
+    {
+     "name": "에듀윌",
+     "rank": 17,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.1724,
+      "anthropic/claude-haiku-5.5": 0.1034,
+      "google/gemini-3.5-flash-lite": 0.1724,
+      "serpapi/google-ai-overview": 0.2069,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "Coloso",
+     "rank": 18,
+     "rates": {
+      "openai/gpt-6-luna": 0.1379,
+      "serpapi/naver-ai-overview": 0.0345,
+      "anthropic/claude-haiku-5.5": 0.0,
+      "google/gemini-3.5-flash-lite": 0.2414,
+      "serpapi/google-ai-overview": 0.2759,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "메가공무원",
+     "rank": 19,
+     "rates": {
+      "openai/gpt-6-luna": 0.0345,
+      "serpapi/naver-ai-overview": 0.1379,
+      "anthropic/claude-haiku-5.5": 0.1724,
+      "google/gemini-3.5-flash-lite": 0.1034,
+      "serpapi/google-ai-overview": 0.1034,
+      "serpapi/naver-ai-mode": 0.0345
+     }
+    },
+    {
+     "name": "EBS 중학 프리미엄",
+     "rank": 20,
+     "rates": {
+      "openai/gpt-6-luna": 0.1034,
+      "serpapi/naver-ai-overview": 0.1034,
+      "anthropic/claude-haiku-5.5": 0.0,
+      "google/gemini-3.5-flash-lite": 0.1034,
+      "serpapi/google-ai-overview": 0.0345,
+      "serpapi/naver-ai-mode": 0.069
+     }
+    }
+   ]
+  },
+  {
+   "key": "products-baby-toys",
+   "name": "장난감",
+   "models": [
+    {
+     "id": "openai/gpt-6-luna",
+     "name": "GPT-6 Luna"
+    },
+    {
+     "id": "serpapi/naver-ai-overview",
+     "name": "Naver AI Briefing"
+    },
+    {
+     "id": "anthropic/claude-haiku-5.5",
+     "name": "Claude Haiku 5.5"
+    },
+    {
+     "id": "google/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash-Lite"
+    },
+    {
+     "id": "serpapi/google-ai-overview",
+     "name": "Google AI Overviews"
+    },
+    {
+     "id": "serpapi/naver-ai-mode",
+     "name": "Naver AI Tab"
+    }
+   ],
+   "brands": [
+    {
+     "name": "레고",
+     "rank": 1,
+     "rates": {
+      "openai/gpt-6-luna": 0.1875,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.3125,
+      "google/gemini-3.5-flash-lite": 0.2812,
+      "serpapi/google-ai-overview": 0.1562,
+      "serpapi/naver-ai-mode": 0.1875
+     }
+    },
+    {
+     "name": "스마트베어 튤립 사운드북",
+     "rank": 2,
+     "rates": {
+      "openai/gpt-6-luna": 0.1875,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.2188,
+      "google/gemini-3.5-flash-lite": 0.25,
+      "serpapi/google-ai-overview": 0.1562,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "피셔프라이스",
+     "rank": 3,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0938,
+      "anthropic/claude-haiku-5.5": 0.1875,
+      "google/gemini-3.5-flash-lite": 0.2188,
+      "serpapi/google-ai-overview": 0.2188,
+      "serpapi/naver-ai-mode": 0.0938
+     }
+    },
+    {
+     "name": "레고 듀플로 (LEGO Duplo)",
+     "rank": 4,
+     "rates": {
+      "openai/gpt-6-luna": 0.1875,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.1875,
+      "google/gemini-3.5-flash-lite": 0.0625,
+      "serpapi/google-ai-overview": 0.0312,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "하페",
+     "rank": 5,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0625,
+      "anthropic/claude-haiku-5.5": 0.1562,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.2812,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "플랜토이즈 (PlanToys)",
+     "rank": 6,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0938,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.1562,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "Grimm’s (그림스)",
+     "rank": 7,
+     "rates": {
+      "openai/gpt-6-luna": 0.125,
+      "serpapi/naver-ai-overview": 0.0625,
+      "anthropic/claude-haiku-5.5": 0.0625,
+      "google/gemini-3.5-flash-lite": 0.1562,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0625
+     }
+    },
+    {
+     "name": "블루래빗",
+     "rank": 8,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.1562,
+      "anthropic/claude-haiku-5.5": 0.0312,
+      "google/gemini-3.5-flash-lite": 0.1562,
+      "serpapi/google-ai-overview": 0.0625,
+      "serpapi/naver-ai-mode": 0.0938
+     }
+    },
+    {
+     "name": "타이니 러브 모빌",
+     "rank": 9,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "코니스 에듀테이블",
+     "rank": 10,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.0312,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.1562,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "숲소리",
+     "rank": 11,
+     "rates": {
+      "openai/gpt-6-luna": 0.0312,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.0312,
+      "google/gemini-3.5-flash-lite": 0.0,
+      "serpapi/google-ai-overview": 0.125,
+      "serpapi/naver-ai-mode": 0.0938
+     }
+    },
+    {
+     "name": "Brio",
+     "rank": 12,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.0625,
+      "serpapi/google-ai-overview": 0.1875,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "그림스 빅레인보우",
+     "rank": 13,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.0,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.0938,
+      "serpapi/google-ai-overview": 0.0312,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "하베브릭스",
+     "rank": 14,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0312,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0312,
+      "serpapi/naver-ai-mode": 0.125
+     }
+    },
+    {
+     "name": "오볼",
+     "rank": 15,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.0312,
+      "anthropic/claude-haiku-5.5": 0.1562,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "다이소",
+     "rank": 16,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.0625,
+      "anthropic/claude-haiku-5.5": 0.0625,
+      "google/gemini-3.5-flash-lite": 0.0625,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "옥스포드",
+     "rank": 17,
+     "rates": {
+      "openai/gpt-6-luna": 0.0938,
+      "serpapi/naver-ai-overview": 0.0312,
+      "anthropic/claude-haiku-5.5": 0.0,
+      "google/gemini-3.5-flash-lite": 0.125,
+      "serpapi/google-ai-overview": 0.0625,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "어스본 코리아 - 사운드북 시리즈",
+     "rank": 18,
+     "rates": {
+      "openai/gpt-6-luna": 0.0,
+      "serpapi/naver-ai-overview": 0.0938,
+      "anthropic/claude-haiku-5.5": 0.125,
+      "google/gemini-3.5-flash-lite": 0.0625,
+      "serpapi/google-ai-overview": 0.0312,
+      "serpapi/naver-ai-mode": 0.0
+     }
+    },
+    {
+     "name": "꼬꼬맘",
+     "rank": 19,
+     "rates": {
+      "openai/gpt-6-luna": 0.0625,
+      "serpapi/naver-ai-overview": 0.125,
+      "anthropic/claude-haiku-5.5": 0.0938,
+      "google/gemini-3.5-flash-lite": 0.0,
+      "serpapi/google-ai-overview": 0.0,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    },
+    {
+     "name": "멜리사 & 더그",
+     "rank": 20,
+     "rates": {
+      "openai/gpt-6-luna": 0.0312,
+      "serpapi/naver-ai-overview": 0.0312,
+      "anthropic/claude-haiku-5.5": 0.1562,
+      "google/gemini-3.5-flash-lite": 0.0625,
+      "serpapi/google-ai-overview": 0.0938,
+      "serpapi/naver-ai-mode": 0.0312
+     }
+    }
+   ]
+  }
+ ]
+}
