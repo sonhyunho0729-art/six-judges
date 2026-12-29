@@ -11,27 +11,33 @@
    "models": [
     {
      "id": "openai/gpt-6-luna",
-     "name": "GPT-6 Luna"
+     "name": "GPT-6 Luna",
+     "label": "GPT"
     },
     {
      "id": "serpapi/naver-ai-overview",
-     "name": "Naver AI Briefing"
+     "name": "Naver AI Briefing",
+     "label": "네이버 AI 브리핑"
     },
     {
      "id": "anthropic/claude-haiku-5.5",
-     "name": "Claude Haiku 5.5"
+     "name": "Claude Haiku 5.5",
+     "label": "클로드"
     },
     {
      "id": "google/gemini-3.5-flash-lite",
-     "name": "Gemini 3.5 Flash-Lite"
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "제미나이"
     },
     {
      "id": "serpapi/google-ai-overview",
-     "name": "Google AI Overviews"
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요"
     },
     {
      "id": "serpapi/naver-ai-mode",
-     "name": "Naver AI Tab"
+     "name": "Naver AI Tab",
+     "label": "네이버 AI 탭"
     }
    ],
    "brands": [
@@ -275,7 +281,18 @@
       "serpapi/naver-ai-mode": 0.0
      }
     }
-   ]
+   ],
+   "near": {
+    "a": "anthropic/claude-haiku-5.5",
+    "b": "serpapi/google-ai-overview",
+    "gap": 0.0406
+   },
+   "far": {
+    "a": "anthropic/claude-haiku-5.5",
+    "b": "serpapi/naver-ai-mode",
+    "gap": 0.1172
+   },
+   "url": "https://www.genrank.com/ko-kr/c/places-cafes"
   },
   {
    "key": "services-restaurant-brands",
@@ -283,27 +300,33 @@
    "models": [
     {
      "id": "openai/gpt-6-luna",
-     "name": "GPT-6 Luna"
+     "name": "GPT-6 Luna",
+     "label": "GPT"
     },
     {
      "id": "serpapi/naver-ai-overview",
-     "name": "Naver AI Briefing"
+     "name": "Naver AI Briefing",
+     "label": "네이버 AI 브리핑"
     },
     {
      "id": "anthropic/claude-haiku-5.5",
-     "name": "Claude Haiku 5.5"
+     "name": "Claude Haiku 5.5",
+     "label": "클로드"
     },
     {
      "id": "google/gemini-3.5-flash-lite",
-     "name": "Gemini 3.5 Flash-Lite"
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "제미나이"
     },
     {
      "id": "serpapi/google-ai-overview",
-     "name": "Google AI Overviews"
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요"
     },
     {
      "id": "serpapi/naver-ai-mode",
-     "name": "Naver AI Tab"
+     "name": "Naver AI Tab",
+     "label": "네이버 AI 탭"
     }
    ],
    "brands": [
@@ -547,7 +570,18 @@
       "serpapi/naver-ai-mode": 0.0312
      }
     }
-   ]
+   ],
+   "near": {
+    "a": "openai/gpt-6-luna",
+    "b": "serpapi/google-ai-overview",
+    "gap": 0.0188
+   },
+   "far": {
+    "a": "google/gemini-3.5-flash-lite",
+    "b": "serpapi/naver-ai-mode",
+    "gap": 0.0859
+   },
+   "url": "https://www.genrank.com/ko-kr/c/services-restaurant-brands"
   },
   {
    "key": "services-travel-airlines",
@@ -555,27 +589,33 @@
    "models": [
     {
      "id": "openai/gpt-6-luna",
-     "name": "GPT-6 Luna"
+     "name": "GPT-6 Luna",
+     "label": "GPT"
     },
     {
      "id": "serpapi/naver-ai-overview",
-     "name": "Naver AI Briefing"
+     "name": "Naver AI Briefing",
+     "label": "네이버 AI 브리핑"
     },
     {
      "id": "anthropic/claude-haiku-5.5",
-     "name": "Claude Haiku 5.5"
+     "name": "Claude Haiku 5.5",
+     "label": "클로드"
     },
     {
      "id": "google/gemini-3.5-flash-lite",
-     "name": "Gemini 3.5 Flash-Lite"
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "제미나이"
     },
     {
      "id": "serpapi/google-ai-overview",
-     "name": "Google AI Overviews"
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요"
     },
     {
      "id": "serpapi/naver-ai-mode",
-     "name": "Naver AI Tab"
+     "name": "Naver AI Tab",
+     "label": "네이버 AI 탭"
     }
    ],
    "brands": [
@@ -819,7 +859,18 @@
       "serpapi/naver-ai-mode": 0.0
      }
     }
-   ]
+   ],
+   "near": {
+    "a": "openai/gpt-6-luna",
+    "b": "serpapi/naver-ai-mode",
+    "gap": 0.0646
+   },
+   "far": {
+    "a": "openai/gpt-6-luna",
+    "b": "google/gemini-3.5-flash-lite",
+    "gap": 0.1875
+   },
+   "url": "https://www.genrank.com/ko-kr/search?q=%ED%95%AD%EA%B3%B5%EC%82%AC"
   },
   {
    "key": "services-travel-booking",
@@ -827,27 +878,33 @@
    "models": [
     {
      "id": "openai/gpt-6-luna",
-     "name": "GPT-6 Luna"
+     "name": "GPT-6 Luna",
+     "label": "GPT"
     },
     {
      "id": "serpapi/naver-ai-overview",
-     "name": "Naver AI Briefing"
+     "name": "Naver AI Briefing",
+     "label": "네이버 AI 브리핑"
     },
     {
      "id": "anthropic/claude-haiku-5.5",
-     "name": "Claude Haiku 5.5"
+     "name": "Claude Haiku 5.5",
+     "label": "클로드"
     },
     {
      "id": "google/gemini-3.5-flash-lite",
-     "name": "Gemini 3.5 Flash-Lite"
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "제미나이"
     },
     {
      "id": "serpapi/google-ai-overview",
-     "name": "Google AI Overviews"
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요"
     },
     {
      "id": "serpapi/naver-ai-mode",
-     "name": "Naver AI Tab"
+     "name": "Naver AI Tab",
+     "label": "네이버 AI 탭"
     }
    ],
    "brands": [
@@ -1091,7 +1148,18 @@
       "serpapi/naver-ai-mode": 0.1429
      }
     }
-   ]
+   ],
+   "near": {
+    "a": "openai/gpt-6-luna",
+    "b": "serpapi/naver-ai-overview",
+    "gap": 0.0554
+   },
+   "far": {
+    "a": "openai/gpt-6-luna",
+    "b": "google/gemini-3.5-flash-lite",
+    "gap": 0.1214
+   },
+   "url": "https://www.genrank.com/ko-kr/c/services-travel-booking"
   },
   {
    "key": "services-financial-banks",
@@ -1099,27 +1167,33 @@
    "models": [
     {
      "id": "openai/gpt-6-luna",
-     "name": "GPT-6 Luna"
+     "name": "GPT-6 Luna",
+     "label": "GPT"
     },
     {
      "id": "serpapi/naver-ai-overview",
-     "name": "Naver AI Briefing"
+     "name": "Naver AI Briefing",
+     "label": "네이버 AI 브리핑"
     },
     {
      "id": "anthropic/claude-haiku-5.5",
-     "name": "Claude Haiku 5.5"
+     "name": "Claude Haiku 5.5",
+     "label": "클로드"
     },
     {
      "id": "google/gemini-3.5-flash-lite",
-     "name": "Gemini 3.5 Flash-Lite"
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "제미나이"
     },
     {
      "id": "serpapi/google-ai-overview",
-     "name": "Google AI Overviews"
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요"
     },
     {
      "id": "serpapi/naver-ai-mode",
-     "name": "Naver AI Tab"
+     "name": "Naver AI Tab",
+     "label": "네이버 AI 탭"
     }
    ],
    "brands": [
@@ -1363,7 +1437,18 @@
       "serpapi/naver-ai-mode": 0.0714
      }
     }
-   ]
+   ],
+   "near": {
+    "a": "openai/gpt-6-luna",
+    "b": "serpapi/naver-ai-overview",
+    "gap": 0.0625
+   },
+   "far": {
+    "a": "serpapi/naver-ai-overview",
+    "b": "google/gemini-3.5-flash-lite",
+    "gap": 0.1911
+   },
+   "url": "https://www.genrank.com/ko-kr/c/services-financial-banks"
   },
   {
    "key": "services-financial-creditcards",
@@ -1371,27 +1456,33 @@
    "models": [
     {
      "id": "openai/gpt-6-luna",
-     "name": "GPT-6 Luna"
+     "name": "GPT-6 Luna",
+     "label": "GPT"
     },
     {
      "id": "serpapi/naver-ai-overview",
-     "name": "Naver AI Briefing"
+     "name": "Naver AI Briefing",
+     "label": "네이버 AI 브리핑"
     },
     {
      "id": "anthropic/claude-haiku-5.5",
-     "name": "Claude Haiku 5.5"
+     "name": "Claude Haiku 5.5",
+     "label": "클로드"
     },
     {
      "id": "google/gemini-3.5-flash-lite",
-     "name": "Gemini 3.5 Flash-Lite"
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "제미나이"
     },
     {
      "id": "serpapi/google-ai-overview",
-     "name": "Google AI Overviews"
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요"
     },
     {
      "id": "serpapi/naver-ai-mode",
-     "name": "Naver AI Tab"
+     "name": "Naver AI Tab",
+     "label": "네이버 AI 탭"
     }
    ],
    "brands": [
@@ -1635,7 +1726,18 @@
       "serpapi/naver-ai-mode": 0.0938
      }
     }
-   ]
+   ],
+   "near": {
+    "a": "openai/gpt-6-luna",
+    "b": "serpapi/naver-ai-overview",
+    "gap": 0.0547
+   },
+   "far": {
+    "a": "anthropic/claude-haiku-5.5",
+    "b": "serpapi/naver-ai-mode",
+    "gap": 0.0922
+   },
+   "url": "https://www.genrank.com/ko-kr/c/services-financial-creditcards"
   },
   {
    "key": "services-education-online",
@@ -1643,27 +1745,33 @@
    "models": [
     {
      "id": "openai/gpt-6-luna",
-     "name": "GPT-6 Luna"
+     "name": "GPT-6 Luna",
+     "label": "GPT"
     },
     {
      "id": "serpapi/naver-ai-overview",
-     "name": "Naver AI Briefing"
+     "name": "Naver AI Briefing",
+     "label": "네이버 AI 브리핑"
     },
     {
      "id": "anthropic/claude-haiku-5.5",
-     "name": "Claude Haiku 5.5"
+     "name": "Claude Haiku 5.5",
+     "label": "클로드"
     },
     {
      "id": "google/gemini-3.5-flash-lite",
-     "name": "Gemini 3.5 Flash-Lite"
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "제미나이"
     },
     {
      "id": "serpapi/google-ai-overview",
-     "name": "Google AI Overviews"
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요"
     },
     {
      "id": "serpapi/naver-ai-mode",
-     "name": "Naver AI Tab"
+     "name": "Naver AI Tab",
+     "label": "네이버 AI 탭"
     }
    ],
    "brands": [
@@ -1907,7 +2015,18 @@
       "serpapi/naver-ai-mode": 0.069
      }
     }
-   ]
+   ],
+   "near": {
+    "a": "openai/gpt-6-luna",
+    "b": "serpapi/naver-ai-mode",
+    "gap": 0.0327
+   },
+   "far": {
+    "a": "anthropic/claude-haiku-5.5",
+    "b": "serpapi/naver-ai-mode",
+    "gap": 0.1035
+   },
+   "url": "https://www.genrank.com/ko-kr/c/services-education-online"
   },
   {
    "key": "products-baby-toys",
@@ -1915,27 +2034,33 @@
    "models": [
     {
      "id": "openai/gpt-6-luna",
-     "name": "GPT-6 Luna"
+     "name": "GPT-6 Luna",
+     "label": "GPT"
     },
     {
      "id": "serpapi/naver-ai-overview",
-     "name": "Naver AI Briefing"
+     "name": "Naver AI Briefing",
+     "label": "네이버 AI 브리핑"
     },
     {
      "id": "anthropic/claude-haiku-5.5",
-     "name": "Claude Haiku 5.5"
+     "name": "Claude Haiku 5.5",
+     "label": "클로드"
     },
     {
      "id": "google/gemini-3.5-flash-lite",
-     "name": "Gemini 3.5 Flash-Lite"
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "제미나이"
     },
     {
      "id": "serpapi/google-ai-overview",
-     "name": "Google AI Overviews"
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요"
     },
     {
      "id": "serpapi/naver-ai-mode",
-     "name": "Naver AI Tab"
+     "name": "Naver AI Tab",
+     "label": "네이버 AI 탭"
     }
    ],
    "brands": [
@@ -2179,7 +2304,18 @@
       "serpapi/naver-ai-mode": 0.0312
      }
     }
-   ]
+   ],
+   "near": {
+    "a": "serpapi/naver-ai-overview",
+    "b": "serpapi/naver-ai-mode",
+    "gap": 0.0469
+   },
+   "far": {
+    "a": "anthropic/claude-haiku-5.5",
+    "b": "serpapi/naver-ai-mode",
+    "gap": 0.0969
+   },
+   "url": "https://www.genrank.com/ko-kr/c/products-baby-toys"
   }
  ]
 }

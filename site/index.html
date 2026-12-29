@@ -3,19 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>여섯 심판: AI 추천으로 싸우는 브랜드 땅따먹기</title>
-<meta name="description" content="AI 여섯 곳이 심판을 보는 브랜드 카드 게임. GenRank.com 데이터로 매주 판이 바뀝니다.">
+<title>여섯 심판: AI마다 다른 브랜드 추천을 한 판으로 확인하는 게임</title>
+<meta name="description" content="AI에게 브랜드를 추천받기 전에 해 보는 3분 게임. GPT, 클로드, 제미나이, 네이버, 구글 AI의 추천이 얼마나 다른지 GenRank.com 데이터로 확인합니다.">
 <meta property="og:title" content="여섯 심판">
 <meta property="og:description" content="같은 브랜드도 AI마다 평가가 다릅니다. AI 심판을 골라 땅을 차지하세요.">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="canonical" href="https://sonhyunho0729-art.github.io/six-judges/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sonhyunho0729-art.github.io/six-judges/">
+<meta property="og:image" content="https://sonhyunho0729-art.github.io/six-judges/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["VideoGame","WebApplication"],"name":"여섯 심판","url":"https://sonhyunho0729-art.github.io/six-judges/","inLanguage":"ko","applicationCategory":"GameApplication","operatingSystem":"Web","description":"AI 여섯 곳의 브랜드 언급률로 땅을 뺏는 게임. 같은 브랜드도 AI마다 얼마나 다르게 추천하는지 보여 줍니다.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"isBasedOn":"https://www.genrank.com/ko-kr"}</script>
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header>
   <h1>여섯 심판</h1>
   <button id="help" type="button">규칙</button>
 </header>
-<p class="intro">AI 여섯 곳이 심판입니다. AI가 더 자주 언급한 브랜드가 땅을 차지합니다.</p>
+<p class="intro">AI에게 카페나 카드를 추천받으시나요? <strong>같은 브랜드도 AI마다 답이 다릅니다.</strong> AI 여섯 곳을 심판으로 앉힌 땅따먹기 한 판으로 확인하고, 어느 AI에 한 번 더 물어볼지 알아 가세요.</p>
 <p id="demo" class="demo" hidden>연습용 가상 데이터입니다. 브랜드와 수치는 실제가 아닙니다.</p>
 <main>
   <section class="bar" aria-label="대국 설정">
@@ -32,7 +38,9 @@
   <p id="status" role="status">불러오는 중</p>
   <section id="result" class="result" hidden>
     <h2><span id="verdict"></span> <span id="final"></span></h2>
+    <p id="advice" class="advice"></p>
     <ul id="facts"></ul>
+    <p class="links"><a id="more" href="#topics">이 분야의 AI 의견 차이 보기</a> <a id="official" href="https://www.genrank.com/ko-kr">GenRank.com에서 전체 순위 보기</a></p>
     <button id="share" type="button">결과 복사하기</button>
     <button id="again" type="button">한 판 더</button>
   </section>
@@ -42,9 +50,24 @@
   <section id="hand0" class="hand" aria-label="내 카드"></section>
   <h2 class="handtitle">상대 카드</h2>
   <section id="hand1" class="hand" aria-label="상대 카드"></section>
+  <section id="topics" class="topics">
+    <h2>분야별로 답이 가장 다른 AI</h2>
+    <ul>
+<!-- topics -->
+<li><a href="ai/places-cafes.html">카페 및 베이커리</a> 클로드, 네이버 AI 탭의 답이 가장 다릅니다.</li>
+<li><a href="ai/services-restaurant-brands.html">외식 프랜차이즈</a> 제미나이, 네이버 AI 탭의 답이 가장 다릅니다.</li>
+<li><a href="ai/services-travel-airlines.html">항공사</a> GPT, 제미나이의 답이 가장 다릅니다.</li>
+<li><a href="ai/services-travel-booking.html">여행사 및 예약 플랫폼</a> GPT, 제미나이의 답이 가장 다릅니다.</li>
+<li><a href="ai/services-financial-banks.html">은행 및 뱅킹</a> 네이버 AI 브리핑, 제미나이의 답이 가장 다릅니다.</li>
+<li><a href="ai/services-financial-creditcards.html">신용카드</a> 클로드, 네이버 AI 탭의 답이 가장 다릅니다.</li>
+<li><a href="ai/services-education-online.html">인터넷 강의</a> 클로드, 네이버 AI 탭의 답이 가장 다릅니다.</li>
+<li><a href="ai/products-baby-toys.html">장난감</a> 클로드, 네이버 AI 탭의 답이 가장 다릅니다.</li>
+<!-- /topics -->
+    </ul>
+  </section>
 </main>
 <footer>
-  <p><a href="https://www.genrank.com" rel="noopener">GenRank.com</a> <span id="source"></span></p>
+  <p>출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a> <span id="source"></span></p>
   <p>카드의 %는 최근 측정 기간에 각 AI가 답변에서 브랜드를 언급한 비율(언급 수 ÷ 질문 시도 수)로, 이 게임이 계산한 값입니다. 품질이나 판매 순위가 아니며, 각 브랜드와 제휴 관계가 없습니다.</p>
 </footer>
 <dialog id="rules">
@@ -59,7 +82,7 @@
   <p>N브리핑은 네이버 AI 브리핑, N탭은 네이버 AI 탭, G개요는 구글 AI 개요입니다.</p>
   <form method="dialog"><button>닫기</button></form>
 </dialog>
-<script src="game.js?v=2"></script>
-<script src="app.js?v=2"></script>
+<script src="game.js?v=3"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

@@ -7,27 +7,33 @@
    "models": [
     {
      "id": "openai/gpt-6-luna",
-     "name": "GPT-6 Luna"
+     "name": "GPT-6 Luna",
+     "label": "GPT"
     },
     {
      "id": "serpapi/naver-ai-overview",
-     "name": "Naver AI Briefing"
+     "name": "Naver AI Briefing",
+     "label": "네이버 AI 브리핑"
     },
     {
      "id": "anthropic/claude-haiku-5.5",
-     "name": "Claude Haiku 5.5"
+     "name": "Claude Haiku 5.5",
+     "label": "클로드"
     },
     {
      "id": "google/gemini-3.5-flash-lite",
-     "name": "Gemini 3.5 Flash-Lite"
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "제미나이"
     },
     {
      "id": "serpapi/google-ai-overview",
-     "name": "Google AI Overviews"
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요"
     },
     {
      "id": "serpapi/naver-ai-mode",
-     "name": "Naver AI Tab"
+     "name": "Naver AI Tab",
+     "label": "네이버 AI 탭"
     }
    ],
    "brands": [
@@ -175,7 +181,18 @@
       "serpapi/naver-ai-mode": 0.29
      }
     }
-   ]
+   ],
+   "url": "https://www.genrank.com/ko-kr/c/demo-cafe",
+   "near": {
+    "a": "serpapi/naver-ai-overview",
+    "b": "serpapi/naver-ai-mode",
+    "gap": 0.1275
+   },
+   "far": {
+    "a": "anthropic/claude-haiku-5.5",
+    "b": "google/gemini-3.5-flash-lite",
+    "gap": 0.25
+   }
   },
   {
    "key": "demo-toy",
@@ -183,27 +200,33 @@
    "models": [
     {
      "id": "openai/gpt-6-luna",
-     "name": "GPT-6 Luna"
+     "name": "GPT-6 Luna",
+     "label": "GPT"
     },
     {
      "id": "serpapi/naver-ai-overview",
-     "name": "Naver AI Briefing"
+     "name": "Naver AI Briefing",
+     "label": "네이버 AI 브리핑"
     },
     {
      "id": "anthropic/claude-haiku-5.5",
-     "name": "Claude Haiku 5.5"
+     "name": "Claude Haiku 5.5",
+     "label": "클로드"
     },
     {
      "id": "google/gemini-3.5-flash-lite",
-     "name": "Gemini 3.5 Flash-Lite"
+     "name": "Gemini 3.5 Flash-Lite",
+     "label": "제미나이"
     },
     {
      "id": "serpapi/google-ai-overview",
-     "name": "Google AI Overviews"
+     "name": "Google AI Overviews",
+     "label": "구글 AI 개요"
     },
     {
      "id": "serpapi/naver-ai-mode",
-     "name": "Naver AI Tab"
+     "name": "Naver AI Tab",
+     "label": "네이버 AI 탭"
     }
    ],
    "brands": [
@@ -351,7 +374,18 @@
       "serpapi/naver-ai-mode": 0.46
      }
     }
-   ]
+   ],
+   "url": "https://www.genrank.com/ko-kr/c/demo-toy",
+   "near": {
+    "a": "serpapi/naver-ai-overview",
+    "b": "anthropic/claude-haiku-5.5",
+    "gap": 0.1308
+   },
+   "far": {
+    "a": "serpapi/naver-ai-overview",
+    "b": "serpapi/google-ai-overview",
+    "gap": 0.2367
+   }
   }
  ]
 }

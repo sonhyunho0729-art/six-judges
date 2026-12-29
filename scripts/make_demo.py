@@ -3,6 +3,8 @@ import json
 import random
 from pathlib import Path
 
+from build_pages import enrich
+
 MODELS = [
     ("openai/gpt-6-luna", "GPT-6 Luna"), ("serpapi/naver-ai-overview", "Naver AI Briefing"),
     ("anthropic/claude-haiku-5.5", "Claude Haiku 5.5"), ("google/gemini-3.5-flash-lite", "Gemini 3.5 Flash-Lite"),
@@ -23,4 +25,4 @@ for key, (name, brands) in SETS.items():
     cats.append({"key": key, "name": name, "models": [{"id": a, "name": b} for a, b in MODELS], "brands": rows})
 out = Path(__file__).resolve().parent.parent / "site" / "data" / "demo.json"
 out.parent.mkdir(parents=True, exist_ok=True)
-out.write_text(json.dumps({"demo": True, "categories": cats}, ensure_ascii=False, indent=1), encoding="utf-8")
+out.write_text(json.dumps(enrich({"demo": True, "categories": cats}), ensure_ascii=False, indent=1), encoding="utf-8")

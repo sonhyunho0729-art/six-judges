@@ -1,0 +1,16 @@
+# 여섯 심판
+
+> AI 여섯 곳이 심판을 보는 브랜드 땅따먹기 게임. 같은 브랜드도 AI마다 언급률이 다르다는 것을 한 판으로 보여 줍니다. 출처: GenRank.com (2026-12-06 ~ 2026-12-27)
+
+- [게임](https://sonhyunho0729-art.github.io/six-judges/)
+
+## 분야별 AI 의견 차이
+
+- [카페 및 베이커리](https://sonhyunho0729-art.github.io/six-judges/ai/places-cafes.html)
+- [외식 프랜차이즈](https://sonhyunho0729-art.github.io/six-judges/ai/services-restaurant-brands.html)
+- [항공사](https://sonhyunho0729-art.github.io/six-judges/ai/services-travel-airlines.html)
+- [여행사 및 예약 플랫폼](https://sonhyunho0729-art.github.io/six-judges/ai/services-travel-booking.html)
+- [은행 및 뱅킹](https://sonhyunho0729-art.github.io/six-judges/ai/services-financial-banks.html)
+- [신용카드](https://sonhyunho0729-art.github.io/six-judges/ai/services-financial-creditcards.html)
+- [인터넷 강의](https://sonhyunho0729-art.github.io/six-judges/ai/services-education-online.html)
+- [장난감](https://sonhyunho0729-art.github.io/six-judges/ai/products-baby-toys.html)

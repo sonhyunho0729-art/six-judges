@@ -11,6 +11,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import build_pages
+
 BASE = os.environ.get("GENRANK_BASE", "https://www.genrank.com/api/v2")
 OUT = Path(__file__).resolve().parent.parent / "site" / "data" / "genrank.json"
 KEYS = [
@@ -50,7 +52,7 @@ def convert(matrix, key):
             if c and c["trials"]:
                 rates[m["id"]] = round(c["mentions"] / c["trials"], 4)
         if len(rates) == len(models):
-            brands.append({"name": row["name"], "rank": row["rank"], "rates": rates})
+            brands.append({"name": row["name"], "slug": row.get("slug"), "rank": row["rank"], "rates": rates})
     if len(models) < 2 or len(brands) < MIN_BRANDS:
         return None
     cat = matrix["category"]
@@ -82,11 +84,12 @@ def main():
         print(f"{name}: 브랜드 {len(cat['brands'])}개, AI {len(cat['models'])}곳")
     if not categories:
         sys.exit("쓸 수 있는 분야가 없습니다. 기존 데이터를 유지합니다.")
+    data = build_pages.enrich({"source": "GenRank.com", "window": window, "categories": categories})
     OUT.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUT.with_suffix(".tmp")
-    tmp.write_text(json.dumps({"source": "GenRank.com", "window": window, "categories": categories},
-                              ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     tmp.replace(OUT)
+    build_pages.build(data, OUT.parent.parent)
 
 
 if __name__ == "__main__":

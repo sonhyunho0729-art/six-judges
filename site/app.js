@@ -20,6 +20,8 @@
 
   let data, category, state, seed, mode, selected = null, busy = false, game = 0, aiRand;
 
+  const GENRANK = 'https://www.genrank.com/ko-kr';
+  const full = id => { const m = category.models.find(x => x.id === id); return m.label || m.name; };
   const pct = v => Math.round(v * 100) + '%';
   const today = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
   function el(tag, cls, text) {
@@ -96,7 +98,7 @@
     return [name.slice(0, cut), name.slice(cut).trim()].map(s => s.length > 7 ? s.slice(0, 6) + '…' : s);
   }
 
-  function render(flipped) {
+  function render(flipped, stamps) {
     const board = $('board');
     const focused = document.activeElement && document.activeElement.getAttribute('data-cell');
     board.replaceChildren();
@@ -131,7 +133,7 @@
     G.SEAMS.forEach(([a, b], s) => {
       const p = pos(G.CELLS[a]), q = pos(G.CELLS[b]), l = look(state.judges[s]);
       const x = (p.x + q.x) / 2, y = (p.y + q.y) / 2 + (p.y === q.y ? 21 : 0), w = l.short.length > 3 ? 48 : l.short.length > 2 ? 38 : 30;
-      const g = svg('g', { class: 'judge', 'data-seam': s });
+      const g = svg('g', { class: 'judge' + (stamps && stamps.includes(s) ? ' stamp' : ''), 'data-seam': s });
       g.append(svg('rect', { x: x - w / 2, y: y - 9, width: w, height: 18, rx: 9, fill: l.color }));
       g.append(svg('text', { x, y: y + 3.5 }, l.short));
       board.append(g);
@@ -201,14 +203,14 @@
     const wins = apply(selected, cell), id = game;
     selected = null; busy = true;
     say(describe(wins, 0));
-    render(wins.map(w => w.cell));
+    render(wins.map(w => w.cell), wins.map(w => w.seam));
     setTimeout(() => {
       if (id !== game) return;
       const m = G.choose(state, $('level').value, aiRand);
       const got = apply(m[0], m[1]);
       busy = false;
       say(describe(got, 1));
-      render(got.map(w => w.cell));
+      render(got.map(w => w.cell), got.map(w => w.seam));
       if (G.isOver(state)) finish();
     }, 900);
   }
@@ -220,6 +222,12 @@
     const facts = $('facts');
     facts.replaceChildren();
 
+    const far = category.far;
+    $('advice').textContent = far ? category.name + ' 추천을 ' + full(far.a) + '에게만 물었다면 ' + full(far.b) +
+      '에게도 물어보세요. 두 AI의 답이 가장 달랐습니다. (브랜드별 언급률 평균 ' + (far.gap * 100).toFixed(1) + '%p 차이)' : '';
+    $('more').href = data.demo ? '#topics' : 'ai/' + category.key + '.html';
+    $('official').href = data.demo ? GENRANK : category.url || GENRANK;
+
     const count = {};
     state.log.forEach(w => { count[w.model] = (count[w.model] || 0) + 1; });
     const top = Object.keys(count).sort((x, y) => count[y] - count[x])[0];
@@ -229,8 +237,10 @@
       const v = category.models.map(m => ({ id: m.id, r: s.card.rates[m.id] })).sort((x, y) => y.r - x.r);
       return { card: s.card, hi: v[0], lo: v[v.length - 1] };
     }).sort((x, y) => (y.hi.r - y.lo.r) - (x.hi.r - x.lo.r))[0];
-    facts.append(el('li', '', 'AI 의견이 가장 갈린 브랜드는 ' + spread.card.name + '입니다. ' + look(spread.hi.id).short + ' ' + pct(spread.hi.r) +
-      ', ' + look(spread.lo.id).short + ' ' + pct(spread.lo.r)));
+    const item = el('li', '', 'AI 의견이 가장 갈린 카드: '), brand = el(spread.card.slug ? 'a' : 'span', '', spread.card.name);
+    if (spread.card.slug) brand.href = GENRANK + '/e/' + encodeURIComponent(spread.card.slug);
+    item.append(brand, ' (' + full(spread.hi.id) + ' ' + pct(spread.hi.r) + ', ' + full(spread.lo.id) + ' ' + pct(spread.lo.r) + ')');
+    facts.append(item);
 
     const close = state.log.slice().sort((x, y) => (x.mine - x.theirs) - (y.mine - y.theirs))[0];
     if (close) facts.append(el('li', '', '가장 아슬아슬한 판정: ' + look(close.model).short + ' 심판, ' + close.card.name + ' ' + pct(close.mine) +
@@ -245,7 +255,7 @@
     const url = new URL(location.pathname, location.href);
     if (mode !== 'daily') { url.searchParams.set('cat', category.key); url.searchParams.set('seed', seed); }
     const text = '여섯 심판 · ' + category.name + (mode === 'daily' ? ' · ' + today() : '') + '\n' +
-      G.score(state).join(' : ') + '\n' + rows + '\n' + url.href;
+      G.score(state).join(' : ') + '\n' + rows + '\n' + $('advice').textContent + '\n' + url.href;
     try {
       await navigator.clipboard.writeText(text);
       $('share').textContent = '복사했습니다';
@@ -259,7 +269,7 @@
     data = d;
     $('demo').hidden = !d.demo;
     $('source').textContent = d.demo ? '연습용 가상 데이터'
-      : '출처: GenRank.com · 한국어 지수 · ' + d.window.from_week + ' ~ ' + d.window.to_week;
+      : '한국어 지수, ' + d.window.from_week + ' ~ ' + d.window.to_week;
     d.categories.forEach(c => { const o = el('option', '', c.name); o.value = c.key; $('category').append(o); });
     $('daily').addEventListener('click', () => start('daily'));
     $('free').addEventListener('click', () => start('free', $('category').value));
@@ -269,7 +279,7 @@
     $('share').addEventListener('click', share);
     $('help').addEventListener('click', () => $('rules').showModal());
     const q = new URLSearchParams(location.search);
-    if (q.get('seed') && d.categories.some(c => c.key === q.get('cat'))) start('free', q.get('cat'), q.get('seed').slice(0, 40));
+    if (d.categories.some(c => c.key === q.get('cat'))) start('free', q.get('cat'), (q.get('seed') || '').slice(0, 40));
     else start('daily');
   }).catch(e => say(e.message));
 })();

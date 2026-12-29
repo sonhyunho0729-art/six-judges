@@ -10,6 +10,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import build_pages
 import fetch_genrank as fg
 
 
@@ -39,6 +40,23 @@ class Convert(unittest.TestCase):
         self.assertIsNone(fg.convert(matrix(9), "k"))
 
 
+class Insight(unittest.TestCase):
+    def test_far_and_near(self):
+        ids = ["a", "b", "c"]
+        cat = {"models": [{"id": i, "name": i} for i in ids],
+               "brands": [{"rates": {"a": .1, "b": .2, "c": .9}}, {"rates": {"a": .1, "b": .1, "c": .5}}]}
+        build_pages.enrich({"categories": [cat]})
+        self.assertEqual(cat["near"], {"a": "a", "b": "b", "gap": .05})
+        self.assertEqual(cat["far"], {"a": "a", "b": "c", "gap": .6})
+
+    def test_names_are_escaped(self):
+        cat = fg.convert(matrix(), "k")
+        cat["brands"][11]["name"] = "<script>x"
+        data = build_pages.enrich({"categories": [cat]})
+        page = build_pages.category_page(data["categories"][0], {"from_week": "1", "to_week": "2"})
+        self.assertNotIn("<script>x", page)
+
+
 class EndToEnd(unittest.TestCase):
     def run_main(self, handler_status):
         seen = []
@@ -60,7 +78,10 @@ class EndToEnd(unittest.TestCase):
         self.addCleanup(srv.shutdown)
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
-        out = Path(tmp.name) / "genrank.json"
+        out = Path(tmp.name) / "data" / "genrank.json"
+        out.parent.mkdir()
+        self.site = Path(tmp.name)
+        (self.site / "index.html").write_text("<!-- topics -->\n<!-- /topics -->", encoding="utf-8")
         out.write_text("old", encoding="utf-8")
         with mock.patch.object(fg, "BASE", f"http://127.0.0.1:{srv.server_port}"), \
                 mock.patch.object(fg, "OUT", out), mock.patch.object(fg, "PAUSE", 0), \
@@ -77,6 +98,15 @@ class EndToEnd(unittest.TestCase):
         self.assertFalse(failed)
         self.assertEqual(len(json.loads(text)["categories"]), len(fg.KEYS) - 1)
         self.assertNotIn("test-key", text)
+        page = (self.site / "ai" / "places-cafes.html").read_text(encoding="utf-8")
+        self.assertIn("https://www.genrank.com/ko-kr/c/places-cafes", page)
+        self.assertIn("https://www.genrank.com/ko-kr/e/11", page)
+        air = (self.site / "ai" / "services-travel-airlines.html").read_text(encoding="utf-8")
+        self.assertIn("/ko-kr/search?q=%ED%95%AD%EA%B3%B5%EC%82%AC", air)
+        self.assertNotIn("/c/services-travel-airlines", air)
+        self.assertIn("출처: ", page)
+        self.assertIn("ai/places-cafes.html", (self.site / "index.html").read_text(encoding="utf-8"))
+        self.assertEqual((self.site / "sitemap.xml").read_text(encoding="utf-8").count("<loc>"), len(fg.KEYS))
         self.assertEqual(seen[0], ("/categories/places-cafes/matrix?language=ko&limit=20", "Bearer test-key"))
 
     def test_failure_keeps_old_file(self):
