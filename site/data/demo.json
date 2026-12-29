@@ -183,15 +183,20 @@
     }
    ],
    "url": "https://www.genrank.com/ko-kr/c/demo-cafe",
-   "near": {
-    "a": "serpapi/naver-ai-overview",
-    "b": "serpapi/naver-ai-mode",
-    "gap": 0.1275
+   "goal": {
+    "label": "가상 카페",
+    "button": "검색해 보기",
+    "base": "https://search.naver.com/search.naver?query=",
+    "suffix": ""
    },
-   "far": {
-    "a": "anthropic/claude-haiku-5.5",
-    "b": "google/gemini-3.5-flash-lite",
-    "gap": 0.25
+   "upset": {
+    "low": "하루한잔",
+    "lowRank": 9,
+    "high": "구름로스터스",
+    "highRank": 2,
+    "model": "anthropic/claude-haiku-5.5",
+    "rate": 0.57,
+    "against": 0.32
    }
   },
   {
@@ -376,15 +381,20 @@
     }
    ],
    "url": "https://www.genrank.com/ko-kr/c/demo-toy",
-   "near": {
-    "a": "serpapi/naver-ai-overview",
-    "b": "anthropic/claude-haiku-5.5",
-    "gap": 0.1308
+   "goal": {
+    "label": "가상 장난감",
+    "button": "검색해 보기",
+    "base": "https://search.naver.com/search.naver?query=",
+    "suffix": ""
    },
-   "far": {
-    "a": "serpapi/naver-ai-overview",
-    "b": "serpapi/google-ai-overview",
-    "gap": 0.2367
+   "upset": {
+    "low": "바람개비랩",
+    "lowRank": 12,
+    "high": "둥둥인형",
+    "highRank": 6,
+    "model": "serpapi/google-ai-overview",
+    "rate": 0.38,
+    "against": 0.14
    }
   }
  ]

@@ -3,72 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>여섯 심판: AI마다 다른 브랜드 추천을 한 판으로 확인하는 게임</title>
-<meta name="description" content="AI에게 브랜드를 추천받기 전에 해 보는 3분 게임. GPT, 클로드, 제미나이, 네이버, 구글 AI의 추천이 얼마나 다른지 GenRank.com 데이터로 확인합니다.">
-<meta property="og:title" content="여섯 심판">
-<meta property="og:description" content="같은 브랜드도 AI마다 평가가 다릅니다. AI 심판을 골라 땅을 차지하세요.">
+<title>여섯 심판: 커피 어디로 갈지 한 판으로 정하는 브랜드 땅따먹기</title>
+<meta name="description" content="점심 먹고 커피 어디로 갈지 못 정했을 때 둘이 두는 3분 보드게임. GPT, 클로드, 제미나이, 네이버, 구글 AI가 심판을 보고 오늘 갈 곳을 정합니다.">
 <link rel="canonical" href="https://sonhyunho0729-art.github.io/six-judges/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sonhyunho0729-art.github.io/six-judges/">
+<meta property="og:title" content="여섯 심판: 커피 어디로 갈지 한 판으로 정하기">
+<meta property="og:description" content="브랜드 카드로 땅을 뺏으면 AI 심판 여섯이 오늘 갈 곳을 정합니다.">
 <meta property="og:image" content="https://sonhyunho0729-art.github.io/six-judges/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":["VideoGame","WebApplication"],"name":"여섯 심판","url":"https://sonhyunho0729-art.github.io/six-judges/","inLanguage":"ko","applicationCategory":"GameApplication","operatingSystem":"Web","description":"AI 여섯 곳의 브랜드 언급률로 땅을 뺏는 게임. 같은 브랜드도 AI마다 얼마나 다르게 추천하는지 보여 줍니다.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"isBasedOn":"https://www.genrank.com/ko-kr"}</script>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
+<link rel="stylesheet" href="style.css?v=4">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["VideoGame","WebApplication"],"name":"여섯 심판","url":"https://sonhyunho0729-art.github.io/six-judges/","inLanguage":"ko","applicationCategory":"GameApplication","operatingSystem":"Web","description":"점심 먹고 커피 어디로 갈지 못 정했을 때 둘이 두는 보드게임. AI 여섯 곳의 브랜드 언급률이 심판입니다.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"isBasedOn":"https://www.genrank.com/ko-kr"}</script>
 </head>
 <body>
 <header>
   <h1>여섯 심판</h1>
   <button id="help" type="button">규칙</button>
 </header>
-<p class="intro">AI에게 카페나 카드를 추천받으시나요? <strong>같은 브랜드도 AI마다 답이 다릅니다.</strong> AI 여섯 곳을 심판으로 앉힌 땅따먹기 한 판으로 확인하고, 어느 AI에 한 번 더 물어볼지 알아 가세요.</p>
-<p id="demo" class="demo" hidden>연습용 가상 데이터입니다. 브랜드와 수치는 실제가 아닙니다.</p>
+<p class="intro">점심 먹고 커피 어디로 갈지 못 정했다면, 한 판 두세요. <strong>AI 심판 여섯이 정해 줍니다.</strong></p>
+<p id="demo" class="note" hidden>연습용 가상 데이터입니다. 브랜드와 수치는 실제가 아닙니다.</p>
+<p id="stale" class="note" hidden>새 측정 데이터를 아직 받지 못해 지난 데이터로 진행합니다.</p>
 <main>
-  <section class="bar" aria-label="대국 설정">
-    <button id="daily" type="button">오늘의 판</button>
-    <button id="free" type="button">새 판</button>
-    <label>분야 <select id="category"></select></label>
-    <label>상대 <select id="level"><option value="easy">쉬움</option><option value="hard">어려움</option></select></label>
-  </section>
-  <div class="score">
-    <span class="me">나 <b id="s0">0</b></span>
-    <span id="mode"></span>
-    <span class="you"><b id="s1">0</b> 상대</span>
+  <p id="status" role="status">판을 차리는 중입니다.</p>
+  <button id="retry" type="button" hidden>다시 시도</button>
+  <div id="play" hidden>
+    <section class="bar" aria-label="판 고르기">
+      <label>정할 것 <select id="category"></select></label>
+      <label>상대 <select id="level"><option value="easy">컴퓨터 (쉬움)</option><option value="hard">컴퓨터 (어려움)</option><option value="friend">옆 사람과 둘이</option></select></label>
+      <button id="daily" type="button">오늘의 판</button>
+      <button id="free" type="button">새 판</button>
+    </section>
+    <section id="result" class="result" hidden>
+      <p id="verdict"></p>
+      <p id="choiceLabel" class="label"></p>
+      <h2 id="choice"></h2>
+      <p id="why"></p>
+      <p class="acts"><a id="go" class="cta" href="#play" target="_blank" rel="noopener">가까운 매장 찾기</a>
+        <button id="again" type="button">한 판 더</button> <button id="share" type="button">결과 복사하기</button></p>
+      <ul id="facts"></ul>
+      <p class="links"><a id="official" href="https://www.genrank.com/ko-kr">GenRank.com에서 보기</a> <a id="more" href="#topics">이 판 공략 보기</a></p>
+    </section>
+    <div id="coach" class="coach" hidden><p id="coachText" role="status"></p><button id="skip" type="button">안내 끄기</button></div>
+    <div class="table">
+      <div class="score">
+        <span class="me"><span id="n0">나</span> <b id="s0">0</b></span>
+        <span id="mode"></span>
+        <span class="you"><b id="s1">0</b> <span id="n1">컴퓨터</span></span>
+      </div>
+      <svg id="board" viewBox="0 0 454 322" role="group" aria-label="게임 보드"></svg>
+    </div>
+    <p class="source">출처: <a id="sourceLink" href="https://www.genrank.com/ko-kr">GenRank.com</a>, <span id="week"></span></p>
+    <p id="detail" class="detail" hidden></p>
+    <h2 id="title0" class="handtitle">파란 카드</h2>
+    <section id="hand0" class="hand" aria-labelledby="title0"></section>
+    <h2 id="title1" class="handtitle">빨간 카드</h2>
+    <section id="hand1" class="hand" aria-labelledby="title1"></section>
   </div>
-  <p id="status" role="status">불러오는 중</p>
-  <section id="result" class="result" hidden>
-    <h2><span id="verdict"></span> <span id="final"></span></h2>
-    <p id="advice" class="advice"></p>
-    <ul id="facts"></ul>
-    <p class="links"><a id="more" href="#topics">이 분야의 AI 의견 차이 보기</a> <a id="official" href="https://www.genrank.com/ko-kr">GenRank.com에서 전체 순위 보기</a></p>
-    <button id="share" type="button">결과 복사하기</button>
-    <button id="again" type="button">한 판 더</button>
-  </section>
-  <div id="coach" class="coach" hidden><p id="coachText" role="status"></p><button id="skip" type="button">안내 끄기</button></div>
-  <svg id="board" viewBox="0 0 454 322" role="group" aria-label="게임 보드"></svg>
-  <h2 class="handtitle">내 카드</h2>
-  <section id="hand0" class="hand" aria-label="내 카드"></section>
-  <h2 class="handtitle">상대 카드</h2>
-  <section id="hand1" class="hand" aria-label="상대 카드"></section>
   <section id="topics" class="topics">
-    <h2>분야별로 답이 가장 다른 AI</h2>
+    <h2>이번 주 이변과 공략</h2>
     <ul>
 <!-- topics -->
-<li><a href="ai/places-cafes.html">카페 및 베이커리</a> 클로드, 네이버 AI 탭의 답이 가장 다릅니다.</li>
-<li><a href="ai/services-restaurant-brands.html">외식 프랜차이즈</a> 제미나이, 네이버 AI 탭의 답이 가장 다릅니다.</li>
-<li><a href="ai/services-travel-airlines.html">항공사</a> GPT, 제미나이의 답이 가장 다릅니다.</li>
-<li><a href="ai/services-travel-booking.html">여행사 및 예약 플랫폼</a> GPT, 제미나이의 답이 가장 다릅니다.</li>
-<li><a href="ai/services-financial-banks.html">은행 및 뱅킹</a> 네이버 AI 브리핑, 제미나이의 답이 가장 다릅니다.</li>
-<li><a href="ai/services-financial-creditcards.html">신용카드</a> 클로드, 네이버 AI 탭의 답이 가장 다릅니다.</li>
-<li><a href="ai/services-education-online.html">인터넷 강의</a> 클로드, 네이버 AI 탭의 답이 가장 다릅니다.</li>
-<li><a href="ai/products-baby-toys.html">장난감</a> 클로드, 네이버 AI 탭의 답이 가장 다릅니다.</li>
+<li><a href="ai/places-cafes.html">카페</a> GPT 심판 앞에서는 19위 디저트39 19%, 9위 스타벅스 0% <a class="src" href="https://www.genrank.com/ko-kr/c/places-cafes">GenRank.com 2026-12-27 측정</a></li>
+<li><a href="ai/services-restaurant-brands.html">밥집</a> 제미나이 심판 앞에서는 20위 피자스쿨 13%, 4위 BBQ 3% <a class="src" href="https://www.genrank.com/ko-kr/c/services-restaurant-brands">GenRank.com 2026-12-27 측정</a></li>
+<li><a href="ai/services-travel-airlines.html">항공사</a> 클로드 심판 앞에서는 20위 스쿠트 항공 29%, 11위 진에어 4% <a class="src" href="https://www.genrank.com/ko-kr/search?q=%ED%95%AD%EA%B3%B5%EC%82%AC">GenRank.com 2026-12-27 측정</a></li>
+<li><a href="ai/services-travel-booking.html">여행 예약 앱</a> 제미나이 심판 앞에서는 19위 호텔스컴바인 29%, 11위 팜투어 14% <a class="src" href="https://www.genrank.com/ko-kr/c/services-travel-booking">GenRank.com 2026-12-27 측정</a></li>
+<li><a href="ai/services-financial-banks.html">은행</a> 구글 AI 개요 심판 앞에서는 20위 광주은행 18%, 10위 다올저축은행 4% <a class="src" href="https://www.genrank.com/ko-kr/c/services-financial-banks">GenRank.com 2026-12-27 측정</a></li>
+<li><a href="ai/services-financial-creditcards.html">신용카드</a> 구글 AI 개요 심판 앞에서는 18위 롯데카드 디지로카 London 31%, 6위 현대카드 ZERO Edition3 (할인형) 0% <a class="src" href="https://www.genrank.com/ko-kr/c/services-financial-creditcards">GenRank.com 2026-12-27 측정</a></li>
+<li><a href="ai/services-education-online.html">인강</a> 클로드 심판 앞에서는 11위 강남인강 38%, 3위 패스트캠퍼스 17% <a class="src" href="https://www.genrank.com/ko-kr/c/services-education-online">GenRank.com 2026-12-27 측정</a></li>
+<li><a href="ai/products-baby-toys.html">장난감</a> 네이버 AI 탭 심판 앞에서는 14위 하베브릭스 13%, 2위 스마트베어 튤립 사운드북 0% <a class="src" href="https://www.genrank.com/ko-kr/c/products-baby-toys">GenRank.com 2026-12-27 측정</a></li>
 <!-- /topics -->
     </ul>
   </section>
 </main>
 <footer>
-  <p>출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a> <span id="source"></span></p>
-  <p>카드의 %는 최근 측정 기간에 각 AI가 답변에서 브랜드를 언급한 비율(언급 수 ÷ 질문 시도 수)로, 이 게임이 계산한 값입니다. 품질이나 판매 순위가 아니며, 각 브랜드와 제휴 관계가 없습니다.</p>
+  <p>출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a> 한국어 지수. 새 측정이 나오면 카드도 바뀝니다.</p>
+  <p>%는 최근 4주 동안 AI가 답변에서 브랜드를 언급한 비율(언급 수 ÷ 질문 시도 수)로, 이 게임이 계산한 값입니다. 품질이나 판매 순위가 아니며, 각 브랜드와 제휴 관계가 없습니다.</p>
+  <p><a href="https://github.com/sonhyunho0729-art/six-judges">GitHub에서 코드 보기</a></p>
 </footer>
 <dialog id="rules">
   <h2>규칙</h2>
@@ -76,13 +88,13 @@
     <li>카드를 한 장 골라 빈칸에 놓습니다. 번갈아 다섯 장씩 놓으면 끝납니다.</li>
     <li>칸과 칸 사이에는 AI 심판이 앉아 있습니다. 상대 칸과 맞닿게 놓으면 그 심판이 두 브랜드를 비교합니다.</li>
     <li>그 AI가 내 브랜드를 더 자주 언급했다면 상대 칸을 가져옵니다. 반대로 한 심판에게라도 지면 방금 놓은 칸을 빼앗깁니다. 같으면 그대로입니다.</li>
-    <li>먼저 두는 쪽은 1점을 안고 시작합니다. 마지막에 점수가 높은 쪽이 이깁니다.</li>
+    <li>먼저 두는 쪽은 1점을 안고 시작합니다. 점수가 높은 쪽이 이기고, 이긴 쪽에서 땅을 가장 많이 빼앗은 브랜드가 오늘의 선택이 됩니다.</li>
   </ol>
-  <p>GPT에게 강한 브랜드가 네이버에서는 약할 수 있습니다. 어느 심판 옆에 놓을지가 승부입니다.</p>
+  <p>카드의 육각형은 여섯 심판의 언급률입니다. 점이 멀리 뻗은 심판 옆에 놓으면 유리합니다.</p>
   <p>N브리핑은 네이버 AI 브리핑, N탭은 네이버 AI 탭, G개요는 구글 AI 개요입니다.</p>
   <form method="dialog"><button>닫기</button></form>
 </dialog>
-<script src="game.js?v=3"></script>
-<script src="app.js?v=3"></script>
+<script src="game.js?v=4"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>

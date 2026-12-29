@@ -31,6 +31,9 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   ok(G.score(tie).join() === '2,1', '같으면 그대로');
   let threw = false; try { G.play(G.play(t, 0, 0), 0, 0); } catch (e) { threw = true; }
   ok(threw, '찬 칸에는 못 놓음');
+  const x = card('x', .5), y = card('y', .4), z = card('z', .3);
+  const end = { board: [{ card: x, owner: 0 }, { card: y, owner: 0 }, { card: z, owner: 1 }], log: [{ player: 0, card: y }, { player: 1, card: z }, { player: 1, card: z }] };
+  ok(G.pick(end).card === y && G.pick(end).flips === 1, '이긴 쪽에서 가장 많이 빼앗은 카드가 선택됨');
 
   }
   if (!part || part === 'sim') {
@@ -78,15 +81,22 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   ok(tips.join('').startsWith('1234-') && !/\d/.test(tips.slice(4).join('')), '첫 판 안내가 1~4단계로 나오고 사라짐');
   ok(!$('#result').hidden && +$('#s0').textContent + +$('#s1').textContent === 11, '화면에서 한 판 완주');
   ok($('#facts').children.length >= 1, '결과 해설 표시');
-  ok($('#advice').textContent.includes('물어보세요') && (data.demo || $('#official').href === data.categories.find(c => c.key === $('#category').value).url), '결과에 조언과 GenRank 링크');
+  ok($('#choice').textContent && $('#go').href.includes('naver.com') && $('#official').href.includes('genrank.com/ko-kr/'), '결과에 오늘의 선택, 할 일, GenRank 링크');
+  ok($('#sourceLink').href.includes('genrank.com') && /측정|가상/.test($('#week').textContent), '판 옆에 출처와 측정 주');
   if (!data.demo) {
     const page = await fetch('../site/' + $('#more').getAttribute('href'));
     ok(page.ok && (await page.text()).includes('출처: '), '분야 페이지가 열리고 출처가 있음');
-    ok(d.querySelectorAll('#topics li').length === data.categories.length, '첫 화면에 분야 목록');
+    ok(d.querySelectorAll('#topics li .src[href*="genrank.com/ko-kr/"]').length === data.categories.length, '첫 화면 목록마다 GenRank 링크와 측정 주');
   }
   ok(d.documentElement.scrollWidth <= 390, '휴대폰 폭에서 가로 넘침 없음');
   $('#again').click();
   ok($('#result').hidden && $('#s0').textContent === '1', '한 판 더');
+  $('#level').value = 'friend'; $('#level').dispatchEvent(new f.contentWindow.Event('change'));
+  for (let i = 0; i < 10; i++) {
+    $('#hand' + i % 2 + ' button').click();
+    $('.cell.open').dispatchEvent(new f.contentWindow.MouseEvent('click', { bubbles: true }));
+  }
+  ok(!$('#result').hidden && +$('#s0').textContent + +$('#s1').textContent === 11 && $('#n1').textContent === '빨강', '둘이서 한 판 완주');
   }
 })().catch(e => lines.push('FAIL ' + e.stack)).finally(() => {
   document.getElementById('out').textContent = lines.join('\n') + '\nDONE';

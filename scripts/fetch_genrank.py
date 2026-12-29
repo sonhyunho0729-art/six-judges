@@ -60,6 +60,13 @@ def convert(matrix, key):
             "models": models, "brands": brands}
 
 
+def rebuild_saved():
+    """수집에 실패해도 저장된 데이터로 페이지는 만들어 링크가 끊기지 않게 한다."""
+    if OUT.exists():
+        data = build_pages.enrich(json.loads(OUT.read_text(encoding="utf-8")))
+        build_pages.build(data, OUT.parent.parent)
+
+
 def main():
     key = os.environ.get("GENRANK_API_KEY", "").strip()
     if not key:
@@ -93,4 +100,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except BaseException:
+        rebuild_saved()
+        raise

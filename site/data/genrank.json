@@ -43,7 +43,6 @@
    "brands": [
     {
      "name": "컴포즈커피",
-     "slug": "컴포즈커피",
      "rank": 1,
      "rates": {
       "openai/gpt-6-luna": 0.25,
@@ -56,7 +55,6 @@
     },
     {
      "name": "투썸",
-     "slug": "투썸",
      "rank": 2,
      "rates": {
       "openai/gpt-6-luna": 0.2188,
@@ -69,7 +67,6 @@
     },
     {
      "name": "메가커피",
-     "slug": "메가커피",
      "rank": 3,
      "rates": {
       "openai/gpt-6-luna": 0.1875,
@@ -82,7 +79,6 @@
     },
     {
      "name": "빽다방",
-     "slug": "빽다방",
      "rank": 4,
      "rates": {
       "openai/gpt-6-luna": 0.1875,
@@ -95,7 +91,6 @@
     },
     {
      "name": "성심당",
-     "slug": "성심당",
      "rank": 5,
      "rates": {
       "openai/gpt-6-luna": 0.1562,
@@ -108,7 +103,6 @@
     },
     {
      "name": "더벤티",
-     "slug": "더벤티",
      "rank": 6,
      "rates": {
       "openai/gpt-6-luna": 0.25,
@@ -121,7 +115,6 @@
     },
     {
      "name": "이성당",
-     "slug": "이성당",
      "rank": 7,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -134,7 +127,6 @@
     },
     {
      "name": "뚜레쥬르",
-     "slug": "뚜레쥬르",
      "rank": 8,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -147,7 +139,6 @@
     },
     {
      "name": "스타벅스",
-     "slug": "스타벅스",
      "rank": 9,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -160,7 +151,6 @@
     },
     {
      "name": "이디야",
-     "slug": "이디야",
      "rank": 10,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -173,7 +163,6 @@
     },
     {
      "name": "메가엠지씨커피",
-     "slug": "메가엠지씨커피",
      "rank": 11,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -186,7 +175,6 @@
     },
     {
      "name": "삼송빵집",
-     "slug": "삼송빵집",
      "rank": 12,
      "rates": {
       "openai/gpt-6-luna": 0.1875,
@@ -199,7 +187,6 @@
     },
     {
      "name": "폴바셋",
-     "slug": "폴바셋",
      "rank": 13,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -212,7 +199,6 @@
     },
     {
      "name": "파리바게뜨",
-     "slug": "파리바게뜨",
      "rank": 14,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -225,7 +211,6 @@
     },
     {
      "name": "블루보틀",
-     "slug": "블루보틀",
      "rank": 15,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -238,7 +223,6 @@
     },
     {
      "name": "테라로사",
-     "slug": "테라로사",
      "rank": 16,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -251,7 +235,6 @@
     },
     {
      "name": "맘모스베이커리",
-     "slug": "맘모스베이커리",
      "rank": 17,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -264,7 +247,6 @@
     },
     {
      "name": "태극당",
-     "slug": "태극당",
      "rank": 18,
      "rates": {
       "openai/gpt-6-luna": 0.0312,
@@ -277,7 +259,6 @@
     },
     {
      "name": "디저트39",
-     "slug": "디저트39",
      "rank": 19,
      "rates": {
       "openai/gpt-6-luna": 0.1875,
@@ -290,7 +271,6 @@
     },
     {
      "name": "노티드",
-     "slug": "노티드",
      "rank": 20,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -302,7 +282,6 @@
      }
     }
    ],
-   "url": "https://www.genrank.com/ko-kr/c/places-cafes",
    "near": {
     "a": "anthropic/claude-haiku-5.5",
     "b": "serpapi/google-ai-overview",
@@ -312,6 +291,22 @@
     "a": "anthropic/claude-haiku-5.5",
     "b": "serpapi/naver-ai-mode",
     "gap": 0.1172
+   },
+   "url": "https://www.genrank.com/ko-kr/c/places-cafes",
+   "goal": {
+    "label": "카페",
+    "button": "가까운 매장 찾기",
+    "base": "https://map.naver.com/p/search/",
+    "suffix": ""
+   },
+   "upset": {
+    "low": "디저트39",
+    "lowRank": 19,
+    "high": "스타벅스",
+    "highRank": 9,
+    "model": "openai/gpt-6-luna",
+    "rate": 0.1875,
+    "against": 0.0
    }
   },
   {
@@ -352,7 +347,6 @@
    "brands": [
     {
      "name": "맘스터치",
-     "slug": "맘스터치",
      "rank": 1,
      "rates": {
       "openai/gpt-6-luna": 0.2188,
@@ -365,7 +359,6 @@
     },
     {
      "name": "버거킹",
-     "slug": "버거킹",
      "rank": 2,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -378,7 +371,6 @@
     },
     {
      "name": "샐러디",
-     "slug": "샐러디",
      "rank": 3,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -391,7 +383,6 @@
     },
     {
      "name": "BBQ",
-     "slug": "bbq",
      "rank": 4,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -404,7 +395,6 @@
     },
     {
      "name": "탕화쿵푸마라탕",
-     "slug": "탕화쿵푸마라탕",
      "rank": 5,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -417,7 +407,6 @@
     },
     {
      "name": "bhc",
-     "slug": "bhc",
      "rank": 6,
      "rates": {
       "openai/gpt-6-luna": 0.1562,
@@ -430,7 +419,6 @@
     },
     {
      "name": "동대문 엽기떡볶이",
-     "slug": "동대문-엽기떡볶이",
      "rank": 7,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -443,7 +431,6 @@
     },
     {
      "name": "파파존스",
-     "slug": "파파존스",
      "rank": 8,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -456,7 +443,6 @@
     },
     {
      "name": "교촌치킨",
-     "slug": "교촌치킨",
      "rank": 9,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -469,7 +455,6 @@
     },
     {
      "name": "신전떡볶이",
-     "slug": "신전떡볶이",
      "rank": 10,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -482,7 +467,6 @@
     },
     {
      "name": "메가커피",
-     "slug": "메가커피",
      "rank": 11,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -495,7 +479,6 @@
     },
     {
      "name": "가장맛있는족발",
-     "slug": "가장맛있는족발",
      "rank": 12,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -508,7 +491,6 @@
     },
     {
      "name": "도미노피자",
-     "slug": "도미노피자",
      "rank": 13,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -521,7 +503,6 @@
     },
     {
      "name": "굽네치킨",
-     "slug": "굽네치킨",
      "rank": 14,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -534,7 +515,6 @@
     },
     {
      "name": "청년다방 (떡볶이 프랜차이즈)",
-     "slug": "청년다방-떡볶이-프랜차이즈",
      "rank": 15,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -547,7 +527,6 @@
     },
     {
      "name": "라화쿵푸",
-     "slug": "라화쿵푸",
      "rank": 16,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -560,7 +539,6 @@
     },
     {
      "name": "맥도날드",
-     "slug": "맥도날드",
      "rank": 17,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -573,7 +551,6 @@
     },
     {
      "name": "마왕족발",
-     "slug": "마왕족발",
      "rank": 18,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -586,7 +563,6 @@
     },
     {
      "name": "처갓집양념치킨",
-     "slug": "처갓집양념치킨",
      "rank": 19,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -599,7 +575,6 @@
     },
     {
      "name": "피자스쿨",
-     "slug": "피자스쿨",
      "rank": 20,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -611,7 +586,6 @@
      }
     }
    ],
-   "url": "https://www.genrank.com/ko-kr/c/services-restaurant-brands",
    "near": {
     "a": "openai/gpt-6-luna",
     "b": "serpapi/google-ai-overview",
@@ -621,6 +595,22 @@
     "a": "google/gemini-3.5-flash-lite",
     "b": "serpapi/naver-ai-mode",
     "gap": 0.0859
+   },
+   "url": "https://www.genrank.com/ko-kr/c/services-restaurant-brands",
+   "goal": {
+    "label": "밥집",
+    "button": "가까운 매장 찾기",
+    "base": "https://map.naver.com/p/search/",
+    "suffix": ""
+   },
+   "upset": {
+    "low": "피자스쿨",
+    "lowRank": 20,
+    "high": "BBQ",
+    "highRank": 4,
+    "model": "google/gemini-3.5-flash-lite",
+    "rate": 0.125,
+    "against": 0.0312
    }
   },
   {
@@ -661,7 +651,6 @@
    "brands": [
     {
      "name": "Singapore Airlines",
-     "slug": "singapore-airlines-2",
      "rank": 1,
      "rates": {
       "openai/gpt-6-luna": 0.625,
@@ -674,7 +663,6 @@
     },
     {
      "name": "Qatar Airways",
-     "slug": "qatar-airways-2",
      "rank": 2,
      "rates": {
       "openai/gpt-6-luna": 0.5,
@@ -687,7 +675,6 @@
     },
     {
      "name": "Korean Air",
-     "slug": "korean-air-2",
      "rank": 3,
      "rates": {
       "openai/gpt-6-luna": 0.6667,
@@ -700,7 +687,6 @@
     },
     {
      "name": "Cathay Pacific",
-     "slug": "cathay-pacific-2",
      "rank": 4,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -713,7 +699,6 @@
     },
     {
      "name": "제주항공",
-     "slug": "제주항공",
      "rank": 5,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -726,7 +711,6 @@
     },
     {
      "name": "튀르키예항공",
-     "slug": "튀르키예항공",
      "rank": 6,
      "rates": {
       "openai/gpt-6-luna": 0.1667,
@@ -739,7 +723,6 @@
     },
     {
      "name": "에어부산",
-     "slug": "에어부산",
      "rank": 7,
      "rates": {
       "openai/gpt-6-luna": 0.2083,
@@ -752,7 +735,6 @@
     },
     {
      "name": "아시아나항공",
-     "slug": "아시아나항공",
      "rank": 8,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -765,7 +747,6 @@
     },
     {
      "name": "에미레이트항공",
-     "slug": "에미레이트항공",
      "rank": 9,
      "rates": {
       "openai/gpt-6-luna": 0.0417,
@@ -778,7 +759,6 @@
     },
     {
      "name": "ANA All Nippon Airways",
-     "slug": "ana-all-nippon-airways-2",
      "rank": 10,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -791,7 +771,6 @@
     },
     {
      "name": "진에어",
-     "slug": "진에어",
      "rank": 11,
      "rates": {
       "openai/gpt-6-luna": 0.1667,
@@ -804,7 +783,6 @@
     },
     {
      "name": "일본항공",
-     "slug": "일본항공",
      "rank": 12,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -817,7 +795,6 @@
     },
     {
      "name": "에어프랑스",
-     "slug": "에어프랑스",
      "rank": 13,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -830,7 +807,6 @@
     },
     {
      "name": "델타 항공",
-     "slug": "델타-항공",
      "rank": 14,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -843,7 +819,6 @@
     },
     {
      "name": "에어프레미아",
-     "slug": "에어프레미아",
      "rank": 15,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -856,7 +831,6 @@
     },
     {
      "name": "EVA Air",
-     "slug": "eva-air-2",
      "rank": 16,
      "rates": {
       "openai/gpt-6-luna": 0.0417,
@@ -869,7 +843,6 @@
     },
     {
      "name": "티웨이항공",
-     "slug": "티웨이항공",
      "rank": 17,
      "rates": {
       "openai/gpt-6-luna": 0.0417,
@@ -882,7 +855,6 @@
     },
     {
      "name": "아에로멕시코",
-     "slug": "아에로멕시코",
      "rank": 18,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -895,7 +867,6 @@
     },
     {
      "name": "에어아시아",
-     "slug": "에어아시아",
      "rank": 19,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -908,7 +879,6 @@
     },
     {
      "name": "스쿠트 항공",
-     "slug": "스쿠트-항공",
      "rank": 20,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -920,7 +890,6 @@
      }
     }
    ],
-   "url": "https://www.genrank.com/ko-kr/search?q=%ED%95%AD%EA%B3%B5%EC%82%AC",
    "near": {
     "a": "openai/gpt-6-luna",
     "b": "serpapi/naver-ai-mode",
@@ -930,6 +899,22 @@
     "a": "openai/gpt-6-luna",
     "b": "google/gemini-3.5-flash-lite",
     "gap": 0.1875
+   },
+   "url": "https://www.genrank.com/ko-kr/search?q=%ED%95%AD%EA%B3%B5%EC%82%AC",
+   "goal": {
+    "label": "항공사",
+    "button": "항공권 찾아보기",
+    "base": "https://search.naver.com/search.naver?query=",
+    "suffix": " 항공권"
+   },
+   "upset": {
+    "low": "스쿠트 항공",
+    "lowRank": 20,
+    "high": "진에어",
+    "highRank": 11,
+    "model": "anthropic/claude-haiku-5.5",
+    "rate": 0.2917,
+    "against": 0.0417
    }
   },
   {
@@ -970,7 +955,6 @@
    "brands": [
     {
      "name": "여기어때",
-     "slug": "여기어때",
      "rank": 1,
      "rates": {
       "openai/gpt-6-luna": 0.3571,
@@ -983,7 +967,6 @@
     },
     {
      "name": "trip.com",
-     "slug": "trip-com-2",
      "rank": 2,
      "rates": {
       "openai/gpt-6-luna": 0.2143,
@@ -996,7 +979,6 @@
     },
     {
      "name": "아고다",
-     "slug": "아고다",
      "rank": 3,
      "rates": {
       "openai/gpt-6-luna": 0.3214,
@@ -1009,7 +991,6 @@
     },
     {
      "name": "스카이스캐너",
-     "slug": "스카이스캐너",
      "rank": 4,
      "rates": {
       "openai/gpt-6-luna": 0.2857,
@@ -1022,7 +1003,6 @@
     },
     {
      "name": "하나투어",
-     "slug": "하나투어",
      "rank": 5,
      "rates": {
       "openai/gpt-6-luna": 0.1786,
@@ -1035,7 +1015,6 @@
     },
     {
      "name": "야놀자",
-     "slug": "야놀자",
      "rank": 6,
      "rates": {
       "openai/gpt-6-luna": 0.2143,
@@ -1048,7 +1027,6 @@
     },
     {
      "name": "부킹닷컴 (Booking.com)",
-     "slug": "부킹닷컴-booking-com",
      "rank": 7,
      "rates": {
       "openai/gpt-6-luna": 0.1071,
@@ -1061,7 +1039,6 @@
     },
     {
      "name": "마이리얼트립",
-     "slug": "마이리얼트립",
      "rank": 8,
      "rates": {
       "openai/gpt-6-luna": 0.1429,
@@ -1074,7 +1051,6 @@
     },
     {
      "name": "Google Flights",
-     "slug": "google-flights-2",
      "rank": 9,
      "rates": {
       "openai/gpt-6-luna": 0.1429,
@@ -1087,7 +1063,6 @@
     },
     {
      "name": "클룩",
-     "slug": "클룩",
      "rank": 10,
      "rates": {
       "openai/gpt-6-luna": 0.1429,
@@ -1100,7 +1075,6 @@
     },
     {
      "name": "팜투어",
-     "slug": "팜투어",
      "rank": 11,
      "rates": {
       "openai/gpt-6-luna": 0.1429,
@@ -1113,7 +1087,6 @@
     },
     {
      "name": "네이버 항공권",
-     "slug": "네이버-항공권",
      "rank": 12,
      "rates": {
       "openai/gpt-6-luna": 0.1786,
@@ -1126,7 +1099,6 @@
     },
     {
      "name": "NOL (공연·여가 예약 플랫폼)",
-     "slug": "nol-공연-여가-예약-플랫폼",
      "rank": 13,
      "rates": {
       "openai/gpt-6-luna": 0.1429,
@@ -1139,7 +1111,6 @@
     },
     {
      "name": "모두투어",
-     "slug": "모두투어",
      "rank": 14,
      "rates": {
       "openai/gpt-6-luna": 0.1071,
@@ -1152,7 +1123,6 @@
     },
     {
      "name": "GetYourGuide",
-     "slug": "getyourguide-2",
      "rank": 15,
      "rates": {
       "openai/gpt-6-luna": 0.1429,
@@ -1165,7 +1135,6 @@
     },
     {
      "name": "허니문리조트",
-     "slug": "허니문리조트",
      "rank": 16,
      "rates": {
       "openai/gpt-6-luna": 0.1429,
@@ -1178,7 +1147,6 @@
     },
     {
      "name": "에어비앤비",
-     "slug": "에어비앤비",
      "rank": 17,
      "rates": {
       "openai/gpt-6-luna": 0.1071,
@@ -1191,7 +1159,6 @@
     },
     {
      "name": "Viator",
-     "slug": "viator-2",
      "rank": 18,
      "rates": {
       "openai/gpt-6-luna": 0.1071,
@@ -1204,7 +1171,6 @@
     },
     {
      "name": "호텔스컴바인",
-     "slug": "호텔스컴바인",
      "rank": 19,
      "rates": {
       "openai/gpt-6-luna": 0.0714,
@@ -1217,7 +1183,6 @@
     },
     {
      "name": "노랑풍선",
-     "slug": "노랑풍선",
      "rank": 20,
      "rates": {
       "openai/gpt-6-luna": 0.0714,
@@ -1229,7 +1194,6 @@
      }
     }
    ],
-   "url": "https://www.genrank.com/ko-kr/c/services-travel-booking",
    "near": {
     "a": "openai/gpt-6-luna",
     "b": "serpapi/naver-ai-overview",
@@ -1239,6 +1203,22 @@
     "a": "openai/gpt-6-luna",
     "b": "google/gemini-3.5-flash-lite",
     "gap": 0.1214
+   },
+   "url": "https://www.genrank.com/ko-kr/c/services-travel-booking",
+   "goal": {
+    "label": "여행 예약 앱",
+    "button": "할인 쿠폰 찾아보기",
+    "base": "https://search.naver.com/search.naver?query=",
+    "suffix": " 할인 쿠폰"
+   },
+   "upset": {
+    "low": "호텔스컴바인",
+    "lowRank": 19,
+    "high": "팜투어",
+    "highRank": 11,
+    "model": "google/gemini-3.5-flash-lite",
+    "rate": 0.2857,
+    "against": 0.1429
    }
   },
   {
@@ -1279,7 +1259,6 @@
    "brands": [
     {
      "name": "카카오뱅크",
-     "slug": "카카오뱅크",
      "rank": 1,
      "rates": {
       "openai/gpt-6-luna": 0.4286,
@@ -1292,7 +1271,6 @@
     },
     {
      "name": "토스뱅크",
-     "slug": "토스뱅크",
      "rank": 2,
      "rates": {
       "openai/gpt-6-luna": 0.4643,
@@ -1305,7 +1283,6 @@
     },
     {
      "name": "KB국민은행",
-     "slug": "kb국민은행",
      "rank": 3,
      "rates": {
       "openai/gpt-6-luna": 0.25,
@@ -1318,7 +1295,6 @@
     },
     {
      "name": "신한은행",
-     "slug": "신한은행",
      "rank": 4,
      "rates": {
       "openai/gpt-6-luna": 0.25,
@@ -1331,7 +1307,6 @@
     },
     {
      "name": "하나은행",
-     "slug": "하나은행",
      "rank": 5,
      "rates": {
       "openai/gpt-6-luna": 0.2143,
@@ -1344,7 +1319,6 @@
     },
     {
      "name": "케이뱅크",
-     "slug": "케이뱅크",
      "rank": 6,
      "rates": {
       "openai/gpt-6-luna": 0.1071,
@@ -1357,7 +1331,6 @@
     },
     {
      "name": "우리은행",
-     "slug": "우리은행",
      "rank": 7,
      "rates": {
       "openai/gpt-6-luna": 0.1071,
@@ -1370,7 +1343,6 @@
     },
     {
      "name": "NH농협은행",
-     "slug": "nh농협은행",
      "rank": 8,
      "rates": {
       "openai/gpt-6-luna": 0.0714,
@@ -1383,7 +1355,6 @@
     },
     {
      "name": "전북은행",
-     "slug": "전북은행",
      "rank": 9,
      "rates": {
       "openai/gpt-6-luna": 0.1071,
@@ -1396,7 +1367,6 @@
     },
     {
      "name": "다올저축은행",
-     "slug": "다올저축은행",
      "rank": 10,
      "rates": {
       "openai/gpt-6-luna": 0.1429,
@@ -1409,7 +1379,6 @@
     },
     {
      "name": "IBK기업은행",
-     "slug": "ibk기업은행",
      "rank": 11,
      "rates": {
       "openai/gpt-6-luna": 0.1071,
@@ -1422,7 +1391,6 @@
     },
     {
      "name": "KB저축은행",
-     "slug": "kb저축은행",
      "rank": 12,
      "rates": {
       "openai/gpt-6-luna": 0.0714,
@@ -1435,7 +1403,6 @@
     },
     {
      "name": "SC제일은행",
-     "slug": "sc제일은행",
      "rank": 13,
      "rates": {
       "openai/gpt-6-luna": 0.1429,
@@ -1448,7 +1415,6 @@
     },
     {
      "name": "OK저축은행",
-     "slug": "ok저축은행",
      "rank": 14,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -1461,7 +1427,6 @@
     },
     {
      "name": "HB저축은행",
-     "slug": "hb저축은행",
      "rank": 15,
      "rates": {
       "openai/gpt-6-luna": 0.1071,
@@ -1474,7 +1439,6 @@
     },
     {
      "name": "우리",
-     "slug": "우리",
      "rank": 16,
      "rates": {
       "openai/gpt-6-luna": 0.0714,
@@ -1487,7 +1451,6 @@
     },
     {
      "name": "IBK저축은행",
-     "slug": "ibk저축은행",
      "rank": 17,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -1500,7 +1463,6 @@
     },
     {
      "name": "토스",
-     "slug": "토스",
      "rank": 18,
      "rates": {
       "openai/gpt-6-luna": 0.0357,
@@ -1513,7 +1475,6 @@
     },
     {
      "name": "교보SBI저축은행",
-     "slug": "교보sbi저축은행",
      "rank": 19,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -1526,7 +1487,6 @@
     },
     {
      "name": "광주은행",
-     "slug": "광주은행",
      "rank": 20,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -1538,7 +1498,6 @@
      }
     }
    ],
-   "url": "https://www.genrank.com/ko-kr/c/services-financial-banks",
    "near": {
     "a": "openai/gpt-6-luna",
     "b": "serpapi/naver-ai-overview",
@@ -1548,6 +1507,22 @@
     "a": "serpapi/naver-ai-overview",
     "b": "google/gemini-3.5-flash-lite",
     "gap": 0.1911
+   },
+   "url": "https://www.genrank.com/ko-kr/c/services-financial-banks",
+   "goal": {
+    "label": "은행",
+    "button": "예금 금리 찾아보기",
+    "base": "https://search.naver.com/search.naver?query=",
+    "suffix": " 예금 금리"
+   },
+   "upset": {
+    "low": "광주은행",
+    "lowRank": 20,
+    "high": "다올저축은행",
+    "highRank": 10,
+    "model": "serpapi/google-ai-overview",
+    "rate": 0.1786,
+    "against": 0.0357
    }
   },
   {
@@ -1588,7 +1563,6 @@
    "brands": [
     {
      "name": "신한카드 Mr.Life",
-     "slug": "신한카드-mr-life",
      "rank": 1,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -1601,7 +1575,6 @@
     },
     {
      "name": "신한카드 Deep Oil",
-     "slug": "신한카드-deep-oil",
      "rank": 2,
      "rates": {
       "openai/gpt-6-luna": 0.1562,
@@ -1614,7 +1587,6 @@
     },
     {
      "name": "삼성카드 & MILEAGE PLATINUM (스카이패스)",
-     "slug": "삼성카드-mileage-platinum-스카이패스",
      "rank": 3,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -1627,7 +1599,6 @@
     },
     {
      "name": "하나 트래블로그",
-     "slug": "하나-트래블로그",
      "rank": 4,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -1640,7 +1611,6 @@
     },
     {
      "name": "우리 카드의정석 2 SUPER",
-     "slug": "우리-카드의정석-2-super",
      "rank": 5,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -1653,7 +1623,6 @@
     },
     {
      "name": "현대카드 ZERO Edition3 (할인형)",
-     "slug": "현대카드-zero-edition3-할인형",
      "rank": 6,
      "rates": {
       "openai/gpt-6-luna": 0.2188,
@@ -1666,7 +1635,6 @@
     },
     {
      "name": "신한 SOL트래블 체크",
-     "slug": "신한-sol트래블-체크",
      "rank": 7,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -1679,7 +1647,6 @@
     },
     {
      "name": "케이뱅크 ONE 체크카드",
-     "slug": "케이뱅크-one-체크카드",
      "rank": 8,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -1692,7 +1659,6 @@
     },
     {
      "name": "삼성 iD SIMPLE",
-     "slug": "삼성-id-simple",
      "rank": 9,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -1705,7 +1671,6 @@
     },
     {
      "name": "트래블월렛",
-     "slug": "트래블월렛",
      "rank": 10,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -1718,7 +1683,6 @@
     },
     {
      "name": "신한카드 Air One",
-     "slug": "신한카드-air-one",
      "rank": 11,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -1731,7 +1695,6 @@
     },
     {
      "name": "KB Youth Club 체크카드",
-     "slug": "kb-youth-club-체크카드",
      "rank": 12,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -1744,7 +1707,6 @@
     },
     {
      "name": "우리 카드의정석 EVERY MILE SKYPASS",
-     "slug": "우리-카드의정석-every-mile-skypass",
      "rank": 13,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -1757,7 +1719,6 @@
     },
     {
      "name": "KB국민 굿데이카드",
-     "slug": "kb국민-굿데이카드",
      "rank": 14,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -1770,7 +1731,6 @@
     },
     {
      "name": "KB국민 트래블러스 체크",
-     "slug": "kb국민-트래블러스-체크",
      "rank": 15,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -1783,7 +1743,6 @@
     },
     {
      "name": "롯데카드 LOCA LIKIT 1.5",
-     "slug": "롯데카드-loca-likit-1-5",
      "rank": 16,
      "rates": {
       "openai/gpt-6-luna": 0.0312,
@@ -1796,7 +1755,6 @@
     },
     {
      "name": "노리2 체크카드",
-     "slug": "노리2-체크카드",
      "rank": 17,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -1809,7 +1767,6 @@
     },
     {
      "name": "롯데카드 디지로카 London",
-     "slug": "롯데카드-디지로카-london",
      "rank": 18,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -1822,7 +1779,6 @@
     },
     {
      "name": "삼성 iD SELECT ALL 카드",
-     "slug": "삼성-id-select-all-카드",
      "rank": 19,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -1835,7 +1791,6 @@
     },
     {
      "name": "토스뱅크 체크카드",
-     "slug": "토스뱅크-체크카드",
      "rank": 20,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -1847,7 +1802,6 @@
      }
     }
    ],
-   "url": "https://www.genrank.com/ko-kr/c/services-financial-creditcards",
    "near": {
     "a": "openai/gpt-6-luna",
     "b": "serpapi/naver-ai-overview",
@@ -1857,6 +1811,22 @@
     "a": "anthropic/claude-haiku-5.5",
     "b": "serpapi/naver-ai-mode",
     "gap": 0.0922
+   },
+   "url": "https://www.genrank.com/ko-kr/c/services-financial-creditcards",
+   "goal": {
+    "label": "신용카드",
+    "button": "연회비와 혜택 찾아보기",
+    "base": "https://search.naver.com/search.naver?query=",
+    "suffix": " 연회비 혜택"
+   },
+   "upset": {
+    "low": "롯데카드 디지로카 London",
+    "lowRank": 18,
+    "high": "현대카드 ZERO Edition3 (할인형)",
+    "highRank": 6,
+    "model": "serpapi/google-ai-overview",
+    "rate": 0.3125,
+    "against": 0.0
    }
   },
   {
@@ -1897,7 +1867,6 @@
    "brands": [
     {
      "name": "인프런",
-     "slug": "인프런",
      "rank": 1,
      "rates": {
       "openai/gpt-6-luna": 0.1724,
@@ -1910,7 +1879,6 @@
     },
     {
      "name": "클래스101",
-     "slug": "클래스101",
      "rank": 2,
      "rates": {
       "openai/gpt-6-luna": 0.2414,
@@ -1923,7 +1891,6 @@
     },
     {
      "name": "패스트캠퍼스",
-     "slug": "패스트캠퍼스",
      "rank": 3,
      "rates": {
       "openai/gpt-6-luna": 0.1724,
@@ -1936,7 +1903,6 @@
     },
     {
      "name": "메가스터디",
-     "slug": "메가스터디",
      "rank": 4,
      "rates": {
       "openai/gpt-6-luna": 0.1379,
@@ -1949,7 +1915,6 @@
     },
     {
      "name": "공단기",
-     "slug": "공단기",
      "rank": 5,
      "rates": {
       "openai/gpt-6-luna": 0.1379,
@@ -1962,7 +1927,6 @@
     },
     {
      "name": "EBSi",
-     "slug": "ebsi",
      "rank": 6,
      "rates": {
       "openai/gpt-6-luna": 0.1379,
@@ -1975,7 +1939,6 @@
     },
     {
      "name": "대성마이맥",
-     "slug": "대성마이맥",
      "rank": 7,
      "rates": {
       "openai/gpt-6-luna": 0.1379,
@@ -1988,7 +1951,6 @@
     },
     {
      "name": "이투스",
-     "slug": "이투스",
      "rank": 8,
      "rates": {
       "openai/gpt-6-luna": 0.1379,
@@ -2001,7 +1963,6 @@
     },
     {
      "name": "엠베스트",
-     "slug": "엠베스트",
      "rank": 9,
      "rates": {
       "openai/gpt-6-luna": 0.1379,
@@ -2014,7 +1975,6 @@
     },
     {
      "name": "해커스공무원",
-     "slug": "해커스공무원",
      "rank": 10,
      "rates": {
       "openai/gpt-6-luna": 0.1034,
@@ -2027,7 +1987,6 @@
     },
     {
      "name": "강남인강",
-     "slug": "강남인강",
      "rank": 11,
      "rates": {
       "openai/gpt-6-luna": 0.1034,
@@ -2040,7 +1999,6 @@
     },
     {
      "name": "해커스",
-     "slug": "해커스",
      "rank": 12,
      "rates": {
       "openai/gpt-6-luna": 0.1379,
@@ -2053,7 +2011,6 @@
     },
     {
      "name": "Udemy",
-     "slug": "udemy",
      "rank": 13,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -2066,7 +2023,6 @@
     },
     {
      "name": "탈잉",
-     "slug": "탈잉",
      "rank": 14,
      "rates": {
       "openai/gpt-6-luna": 0.1034,
@@ -2079,7 +2035,6 @@
     },
     {
      "name": "생활코딩",
-     "slug": "생활코딩",
      "rank": 15,
      "rates": {
       "openai/gpt-6-luna": 0.0345,
@@ -2092,7 +2047,6 @@
     },
     {
      "name": "YBM (인강)",
-     "slug": "ybm-인강-2",
      "rank": 16,
      "rates": {
       "openai/gpt-6-luna": 0.1379,
@@ -2105,7 +2059,6 @@
     },
     {
      "name": "에듀윌",
-     "slug": "에듀윌",
      "rank": 17,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -2118,7 +2071,6 @@
     },
     {
      "name": "Coloso",
-     "slug": "coloso",
      "rank": 18,
      "rates": {
       "openai/gpt-6-luna": 0.1379,
@@ -2131,7 +2083,6 @@
     },
     {
      "name": "메가공무원",
-     "slug": "메가공무원",
      "rank": 19,
      "rates": {
       "openai/gpt-6-luna": 0.0345,
@@ -2144,7 +2095,6 @@
     },
     {
      "name": "EBS 중학 프리미엄",
-     "slug": "ebs-중학-프리미엄",
      "rank": 20,
      "rates": {
       "openai/gpt-6-luna": 0.1034,
@@ -2156,7 +2106,6 @@
      }
     }
    ],
-   "url": "https://www.genrank.com/ko-kr/c/services-education-online",
    "near": {
     "a": "openai/gpt-6-luna",
     "b": "serpapi/naver-ai-mode",
@@ -2166,6 +2115,22 @@
     "a": "anthropic/claude-haiku-5.5",
     "b": "serpapi/naver-ai-mode",
     "gap": 0.1035
+   },
+   "url": "https://www.genrank.com/ko-kr/c/services-education-online",
+   "goal": {
+    "label": "인강",
+    "button": "수강료 찾아보기",
+    "base": "https://search.naver.com/search.naver?query=",
+    "suffix": " 수강료"
+   },
+   "upset": {
+    "low": "강남인강",
+    "lowRank": 11,
+    "high": "패스트캠퍼스",
+    "highRank": 3,
+    "model": "anthropic/claude-haiku-5.5",
+    "rate": 0.3793,
+    "against": 0.1724
    }
   },
   {
@@ -2206,7 +2171,6 @@
    "brands": [
     {
      "name": "레고",
-     "slug": "레고",
      "rank": 1,
      "rates": {
       "openai/gpt-6-luna": 0.1875,
@@ -2219,7 +2183,6 @@
     },
     {
      "name": "스마트베어 튤립 사운드북",
-     "slug": "스마트베어-튤립-사운드북",
      "rank": 2,
      "rates": {
       "openai/gpt-6-luna": 0.1875,
@@ -2232,7 +2195,6 @@
     },
     {
      "name": "피셔프라이스",
-     "slug": "피셔프라이스",
      "rank": 3,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -2245,7 +2207,6 @@
     },
     {
      "name": "레고 듀플로 (LEGO Duplo)",
-     "slug": "레고-듀플로-lego-duplo",
      "rank": 4,
      "rates": {
       "openai/gpt-6-luna": 0.1875,
@@ -2258,7 +2219,6 @@
     },
     {
      "name": "하페",
-     "slug": "하페",
      "rank": 5,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -2271,7 +2231,6 @@
     },
     {
      "name": "플랜토이즈 (PlanToys)",
-     "slug": "플랜토이즈-plantoys",
      "rank": 6,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -2284,7 +2243,6 @@
     },
     {
      "name": "Grimm’s (그림스)",
-     "slug": "grimm-s-그림스",
      "rank": 7,
      "rates": {
       "openai/gpt-6-luna": 0.125,
@@ -2297,7 +2255,6 @@
     },
     {
      "name": "블루래빗",
-     "slug": "블루래빗",
      "rank": 8,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -2310,7 +2267,6 @@
     },
     {
      "name": "타이니 러브 모빌",
-     "slug": "타이니-러브-모빌",
      "rank": 9,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -2323,7 +2279,6 @@
     },
     {
      "name": "코니스 에듀테이블",
-     "slug": "코니스-에듀테이블",
      "rank": 10,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -2336,7 +2291,6 @@
     },
     {
      "name": "숲소리",
-     "slug": "숲소리",
      "rank": 11,
      "rates": {
       "openai/gpt-6-luna": 0.0312,
@@ -2349,7 +2303,6 @@
     },
     {
      "name": "Brio",
-     "slug": "brio",
      "rank": 12,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -2362,7 +2315,6 @@
     },
     {
      "name": "그림스 빅레인보우",
-     "slug": "그림스-빅레인보우",
      "rank": 13,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -2375,7 +2327,6 @@
     },
     {
      "name": "하베브릭스",
-     "slug": "하베브릭스",
      "rank": 14,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -2388,7 +2339,6 @@
     },
     {
      "name": "오볼",
-     "slug": "오볼",
      "rank": 15,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -2401,7 +2351,6 @@
     },
     {
      "name": "다이소",
-     "slug": "다이소",
      "rank": 16,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -2414,7 +2363,6 @@
     },
     {
      "name": "옥스포드",
-     "slug": "옥스포드",
      "rank": 17,
      "rates": {
       "openai/gpt-6-luna": 0.0938,
@@ -2427,7 +2375,6 @@
     },
     {
      "name": "어스본 코리아 - 사운드북 시리즈",
-     "slug": "어스본-코리아-사운드북-시리즈",
      "rank": 18,
      "rates": {
       "openai/gpt-6-luna": 0.0,
@@ -2440,7 +2387,6 @@
     },
     {
      "name": "꼬꼬맘",
-     "slug": "꼬꼬맘",
      "rank": 19,
      "rates": {
       "openai/gpt-6-luna": 0.0625,
@@ -2453,7 +2399,6 @@
     },
     {
      "name": "멜리사 & 더그",
-     "slug": "멜리사-더그",
      "rank": 20,
      "rates": {
       "openai/gpt-6-luna": 0.0312,
@@ -2465,7 +2410,6 @@
      }
     }
    ],
-   "url": "https://www.genrank.com/ko-kr/c/products-baby-toys",
    "near": {
     "a": "serpapi/naver-ai-overview",
     "b": "serpapi/naver-ai-mode",
@@ -2475,6 +2419,22 @@
     "a": "anthropic/claude-haiku-5.5",
     "b": "serpapi/naver-ai-mode",
     "gap": 0.0969
+   },
+   "url": "https://www.genrank.com/ko-kr/c/products-baby-toys",
+   "goal": {
+    "label": "장난감",
+    "button": "가격 찾아보기",
+    "base": "https://search.naver.com/search.naver?query=",
+    "suffix": " 가격"
+   },
+   "upset": {
+    "low": "하베브릭스",
+    "lowRank": 14,
+    "high": "스마트베어 튤립 사운드북",
+    "highRank": 2,
+    "model": "serpapi/naver-ai-mode",
+    "rate": 0.125,
+    "against": 0.0
    }
   }
  ]

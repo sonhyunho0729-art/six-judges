@@ -106,6 +106,14 @@
   const score = s => s.board.reduce((n, c) => { if (c) n[c.owner]++; return n; }, [1, 0]);
   const isOver = s => s.board.every(Boolean);
 
+  // 오늘의 선택: 이긴 쪽 땅에 남은 카드 중 칸을 가장 많이 빼앗은 것
+  function pick(state) {
+    const n = score(state), winner = n[0] > n[1] ? 0 : 1;
+    const flips = card => state.log.filter(w => w.player === winner && w.card === card).length;
+    return state.board.filter(c => c.owner === winner).map(c => ({ card: c.card, flips: flips(c.card) }))
+      .sort((a, b) => b.flips - a.flips)[0];
+  }
+
   function moves(state) {
     const out = [];
     state.hands[state.turn].forEach((_, h) => state.board.forEach((c, i) => { if (!c) out.push([h, i]); }));
@@ -142,5 +150,5 @@
     return picks[Math.floor(rand() * picks.length)];
   }
 
-  root.SixJudges = { CELLS, SEAMS, NEIGHBORS, hash, rng, create, verdicts, play, score, isOver, moves, choose };
+  root.SixJudges = { CELLS, SEAMS, NEIGHBORS, hash, rng, create, verdicts, play, score, isOver, pick, moves, choose };
 })(window);

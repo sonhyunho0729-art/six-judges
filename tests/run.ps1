@@ -1,6 +1,6 @@
 ﻿# 모든 테스트를 동시에 실행: powershell -ExecutionPolicy Bypass -File tests\run.ps1
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
-$p = Split-Path $PSScriptRoot; $t = Join-Path $env:TEMP 'six-judges-test'; New-Item -ItemType Directory -Force $t | Out-Null
+$p = Split-Path $PSScriptRoot; $t = Join-Path $env:TEMP 'six-judges-test'; if (Test-Path $t) { Remove-Item $t -Recurse -Force }; New-Item -ItemType Directory -Force $t | Out-Null # 예전 파일이 캐시에 남지 않게 새로 시작
 $chrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe'; $u = 'http://127.0.0.1:8790'
 $srv = Start-Process python -ArgumentList "`"$p\tests\serve.py`" 8790" -PassThru -WindowStyle Hidden
 try {
